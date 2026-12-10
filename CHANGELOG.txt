@@ -27,3 +27,13 @@ Audience research & five campaigns.
 -CAMPAIGNS: CAM-0001 IT providers, CAM-0002 schools, CAM-0003 makers, CAM-0004 opsec, CAM-0005 developers. All DRAFT.
 -CAMPAIGNS/README: the five, the order to run them, & the re-check rule.
 -README: RESEARCH row & current state.
+
+--------------------
+COMMIT 12/10/2026
+Clearances CLR-0001 & CLR-0002.
+
+-Claims Register: CLM-0011 & CLM-0012 are CLEARED, with Purple_Team's wording word for word. New statuses CLEARED & SUSPENDED, & a section on how clearances lapse.
+-Fund application: Project description uses the cleared wording. Cut *files never leave it*, *every converter runs inside a sandbox*, *no third-party connections*, *uploads are scanned first by ScanCore* & *security-first*. Before you submit, item 5 rewritten.
+-CAM-0004 & CAM-0005: use the cleared wording & name what the records bar. Both wait on NCR-0018 before the sandbox paragraph goes out.
+-README, AGENTS, CHARTER, template, checklist & campaigns README: updated to match.
+

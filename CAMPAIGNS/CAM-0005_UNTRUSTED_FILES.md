@@ -2,7 +2,7 @@
 
 **ID:** CAM-0005
 **Title:** Converting files you do not trust
-**Status:** DRAFT, held back in part. See *Held back* below.
+**Status:** DRAFT
 **Owner:** Justin Grimes
 **Audience:** Developers who accept file uploads & convert them on a server
 **Time budget:** 10 hours, & the stop date 2027-03-31
@@ -24,14 +24,20 @@ A converter parses hostile input, so it needs a sandbox. Sandboxes fail, so the 
 1. Why a file converter is an attack surface. General engineering, no claims.
 2. What OWASP recommends: a throwaway sandbox per conversion. CLM-0019.
 3. Why a sandbox is not enough on its own: CERT/CC documented Ghostscript `-dSAFER` sandbox bypasses in 2018 that could allow remote command execution. CLM-0020. The article says this is about Ghostscript & not about HRConvert2.
-4. **Held back.** How HRConvert2 runs each converter, in the words Purple_Team clears.
+4. How HRConvert2 runs its converters, in Purple_Team's cleared wording for CLM-0011 (CLR-0001), word for word, with its Docker condition. Nothing about network isolation.
 5. The invitation: read the design, try to break it, open an issue. The source is on GitHub under GPL-3.0.
 
-**Claims used:** CLM-0004, CLM-0016, CLM-0019, CLM-0020.
+**Claims used:** CLM-0004, CLM-0011, CLM-0016, CLM-0019, CLM-0020.
 
-## Held back
+## Cleared wording & what stays barred
 
-Section 4 needs **CLM-0011**, the sandbox claim, which is `PENDING` & must carry the Docker `SYS_ADMIN` condition. Purple_Team's **NCR-0011** (open) concerns HRConvert2's egress test, so the article says nothing about network isolation. Sections 1 to 3 & 5 can be written now. The article is not published until section 4 is cleared, because an article about sandboxes that skips the product's own is not worth the Owner's hours.
+Section 4 uses [CLR-0001](https://github.com/zelon88/Purple_Team/blob/main/RECORDS/CLEARANCES/CLR-0001.md), cleared 2026-12-10 against the HRConvert2 version the record names:
+
+> HRConvert2 runs its file converters inside a bubblewrap sandbox. A server that cannot build the sandbox refuses those conversions by default. In Docker, start the container with `--cap-add SYS_ADMIN` so it can build the sandbox. Without it, most converters are refused & the rest run unprotected, with a warning.
+
+The article adds no claim of its own about the sandbox. The record bars any claim about network isolation (NCR-0011 is open), *every conversion is sandboxed*, *always sandboxed*, *cannot be exploited*, *secure* as an absolute & any guarantee. The article says, citing CLM-0020, that sandbox bypasses have happened in Ghostscript, & that its wording on HRConvert2 is what QC cleared.
+
+A clearance lapses when a release does not re-confirm it, is suspended while an open NCR or hold contradicts it, & lapses each 1 January. **Open CLR-0001 on the day the article goes out & again at each edit.** NCR-0018, open, concerns a mismatch between the README's Docker command & `config.php`'s comment. If it finds the README wrong, CLR-0001 is suspended & the article's section 4 comes down.
 
 ## Where & how
 
@@ -52,7 +58,7 @@ Read the design & try to break it.
 
 ## Pushback
 
-**Marketing manager:** No publication until Purple_Team has cleared CLM-0011. No numbers about how many vulnerabilities HRConvert2 has fixed, & no mention of any advisory under embargo; CLM-0007 is the only advisory count allowed. The article does not claim the sandbox is unbreakable & does not use *secure*.
+**Marketing manager:** Publish after NCR-0018 closes. An article lives longer than a post, & section 4 repeats the README's Docker command. No numbers about how many vulnerabilities HRConvert2 has fixed, & no mention of any advisory under embargo; CLM-0007 is the only advisory count allowed. The article does not claim the sandbox is unbreakable & does not use *secure*.
 
 **Owner:** pending.
 

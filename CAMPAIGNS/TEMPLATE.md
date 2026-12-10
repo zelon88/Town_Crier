@@ -19,7 +19,7 @@ Why this audience, what they care about & how they would find out about us.
 
 The message in plain words.
 
-**Claims used:** each `CLM-` ID. None may be `PENDING`.
+**Claims used:** each `CLM-` ID. None may be `PENDING` or `SUSPENDED`. A `CLEARED` claim uses its record's wording only, & its record is checked before each post.
 
 ## Where & how
 
