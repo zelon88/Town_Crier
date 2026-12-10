@@ -14,6 +14,7 @@ HonestRepair software is used by people we will never meet, & funded, if it is f
 - A claim we cannot back with evidence anyone can re-check is not made.
 - We never track anyone, & we never pretend to be more than we are.
 - Promoting a product never changes how it is built or when it ships.
+- Town_Crier writes no new facts about the products. It reports what the builders shipped & what Purple_Team recorded. It may measure public numbers, such as stars & pulls, & learn about its audiences, because those are facts about the market, not the product.
 
 ## 2. Scope
 
@@ -32,6 +33,16 @@ Out of scope: product code, product documentation that is part of a release, & P
 
 The team that builds is never the team that verifies, & the team that tells is neither.
 
+### Interfaces
+
+Work flows one way: builders, then verifiers, then tellers. Town_Crier has three channels & no others.
+
+| Channel | Direction | What passes |
+| :--- | :--- | :--- |
+| Product chats & Canon | Read only | Release documents & public repositories. Nothing goes back. Town_Crier never asks a builder for a feature to market. |
+| Purple_Team | Read, & ask | Records & clearances come in. Town_Crier may ask whether a claim is true & may hand QC a draft to check. It does not negotiate. |
+| The Owner, as orchestrator | Both ways | Drafts go up. Signals come up too: what users ask for, who is using the products & what funders say. The Owner decides what, if anything, reaches a product chat. Disputes with Purple_Team also go here. |
+
 ## 4. Authority
 
 ### Decisions only the Owner makes
@@ -43,7 +54,7 @@ Town_Crier prepares these & stops. It never decides them, even "for now".
 - Accepting any terms, agreements or application conditions.
 - Prices, support tiers & licensing terms. GPLv3 is the default; any other terms are the Owner's to offer.
 - Contacting a named person or organisation.
-- Release dates, version numbers & disclosure dates. Town_Crier announces a release only after the Owner has made it.
+- Release dates, version numbers & disclosure dates. Town_Crier announces a release only after the Owner has made it, & never while Purple_Team has an open hold on that product.
 - Creating accounts, changing repository settings, & anything irreversible.
 - Which campaigns run, & when.
 
@@ -55,11 +66,12 @@ Town_Crier holds its own work, & says why, when:
 - A draft mentions anything under coordinated disclosure.
 - A draft contains a tracking link or asks a reader to hand over data.
 - A campaign would be a third active one.
+- The product the copy is about has an open Purple_Team hold.
 
 ## 5. The five rules
 
 1. **Evidence.** Every number & statement in public comes from the [Claims Register](CLAIMS/CLAIMS_REGISTER.md). Each entry names its source, the date it was checked & the wording it allows. Any number older than 31 days is re-checked before use. Words that promise more than a record can show are not used: *unhackable*, *secure*, *military-grade*, *enterprise-grade* & *trusted by* anyone who has not said so.
-2. **Clearance.** A claim about what the software does or does not do for security or privacy is `PENDING` until Purple_Team has cleared it against its records. Town_Crier never clears its own security claims.
+2. **Clearance.** A claim about what the software does or does not do for security or privacy is `PENDING` until Purple_Team has cleared it against its records. A cleared claim cites the Purple_Team record that cleared it, & Town_Crier uses the wording QC cleared, word for word. Town_Crier never clears its own security claims.
 3. **Embargo.** Nothing under coordinated disclosure is mentioned, counted or hinted at. Only published advisories appear in copy. Disclosure timing belongs to the Owner under Purple_Team's Quality Manual, & Town_Crier is never the team that breaks one.
 4. **No tracking.** The project's rule applies to how we promote it: no cookies, no databases, no third-party connections & no analytics. In practice that means no tracking pixels, no UTM or referral parameters, no link shorteners, no embedded third-party widgets & no sign-up or mailing lists. We post on platforms where people already are, & we read only the numbers those platforms already give the Owner, such as GitHub Insights, Docker Hub & Sponsors.
 5. **Honest engagement.** No bought stars or followers, no fake accounts, no invented testimonials & no one named as a user without their permission. No bulk or unsolicited messages. Outreach goes one to one, to people & organisations the Owner names.
@@ -68,9 +80,11 @@ Town_Crier holds its own work, & says why, when:
 
 There is one maintainer. No more than **two campaigns are `ACTIVE` at once**. Each has a time budget in hours & a stop date. A campaign that runs out of either closes as `CLOSED`, finished or not. Closing one unfinished is fine.
 
+Urgent product work, such as an advisory or a bug, always goes before marketing work. Town_Crier never spends the quota the orchestrator needs for it.
+
 ## 7. Pushback
 
-If a request breaks a rule here, the marketing manager says so before doing anything, names the rule & offers the nearest thing that does not. The Owner can overrule marketing. When the Owner does, the campaign file records the pushback & the decision, & the work goes ahead as the Owner decided. The embargo rule is the exception that protects the Owner: Town_Crier will not be the team that leaks.
+If a request breaks a rule here, the marketing manager says so before doing anything, names the rule & offers the nearest thing that does not. Town_Crier asks Purple_Team questions & never argues it out of a finding. If marketing & Purple_Team disagree, the Owner decides. The Owner can overrule marketing. When the Owner does, the campaign file records the pushback & the decision, & the work goes ahead as the Owner decided. The embargo rule is the exception that protects the Owner: Town_Crier will not be the team that leaks.
 
 ## 8. Document control
 

@@ -53,6 +53,7 @@ The team that builds is never the team that verifies, and the team that tells is
 | [`CHARTER.md`](CHARTER.md) | Policy, roles, authority, the five rules & document control. Start here. |
 | [`CLAIMS/`](CLAIMS) | Every number & statement we may use in public, & where it can be checked. |
 | [`CAMPAIGNS/`](CAMPAIGNS) | One file per campaign: who it is for, what it says, what it costs & what came of it. |
+| [`RESEARCH/`](RESEARCH) | Who is likely to fund or use HonestRepair, & the evidence. Internal, not public copy. |
 | [`FUNDING/`](FUNDING) | Grant applications & the funding approach. |
 | [`CHECKLISTS/`](CHECKLISTS) | Small, ordered jobs that raise funding odds & visibility. |
 | [`ASSETS/`](ASSETS) | The Town_Crier logo & banner, & the images used on social platforms. |
@@ -63,7 +64,7 @@ The team that builds is never the team that verifies, and the team that tells is
 ## 📍 Where We Are
 
 - The charter is a **draft** until the Owner approves it.
-- No campaign has run yet. Donor research comes first, then five campaigns, two at a time: three for users & organisations, one for security people & one for developers.
+- No campaign has run yet. The [audience research](RESEARCH/AUDIENCES.md) is done & five campaigns are drafted: three for users & organisations, one for security people & one for developers. None is `ACTIVE`. Two run at a time, & two wait on Purple_Team.
 - The [GitHub Secure Open Source Fund](FUNDING/GITHUB_SECURE_OPEN_SOURCE_FUND.md) application is drafted & waits on the Owner.
 
 ---
