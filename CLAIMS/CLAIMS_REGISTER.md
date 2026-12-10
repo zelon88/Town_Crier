@@ -14,6 +14,8 @@ The only source of numbers & statements Town_Crier may use in public. If it is n
 | `SOURCED` | Stated by a product's own documentation. Not independently counted or tested. |
 | `HEDGED` | True only with the wording in the *Say it like this* column. |
 | `PENDING` | A security or privacy claim. Not used until Purple_Team clears it against its records. |
+| `CLEARED` | A security or privacy claim Purple_Team has cleared. Use the wording in its record, word for word. Check the record's status on the day you use it. |
+| `SUSPENDED` | Its Purple_Team record is suspended or has lapsed. The claim comes down from every public page until the record is `CLEARED` again. |
 | `RETIRED` | No longer true, or no longer used. Kept so the number is never reused. |
 
 *Cleared by* holds the Purple_Team record that cleared a security or privacy claim. Town_Crier uses the wording that record allows, word for word. Claims that make no such promise read `n/a`.
@@ -34,8 +36,8 @@ A number older than 31 days is re-checked before it is used. Figures that move, 
 | CLM-0008 | HRConvert2 handles 530+ formats. | "530+ formats" | HRConvert2 README. Not independently counted. | 2026-12-10 | `SOURCED` | n/a |
 | CLM-0009 | HRConvert2 ships in 26 languages. | "26 languages" | HRConvert2 README. Not independently counted. | 2026-12-10 | `SOURCED` | n/a |
 | CLM-0010 | HRConvert2 runs on a Raspberry Pi. | "Runs on a Raspberry Pi" | HRConvert2 README, hardware row: Raspberry Pi Model B+. Not tested by Town_Crier. | 2026-12-10 | `SOURCED` | n/a |
-| CLM-0011 | Every converter that parses an upload runs in a bubblewrap sandbox with no network. | Not yet. It must carry its condition: the README says the Docker image needs `SYS_ADMIN` to build the sandbox. | HRConvert2 README. Purple_Team's Quality Manual treats the sandbox as the security boundary. | 2026-12-10 | `PENDING` | pending |
-| CLM-0012 | HRConvert2 uses no cookies, no database, no CDN, no analytics & no telemetry. | Not yet. The README also describes optional accounts, so the exact wording needs clearing. | HRConvert2 README | 2026-12-10 | `PENDING` | pending |
+| CLM-0011 | HRConvert2 runs its file converters in a bubblewrap sandbox, & the Docker image needs `--cap-add SYS_ADMIN` to build it. | "HRConvert2 runs its file converters inside a bubblewrap sandbox. A server that cannot build the sandbox refuses those conversions by default. In Docker, start the container with `--cap-add SYS_ADMIN` so it can build the sandbox. Without it, most converters are refused & the rest run unprotected, with a warning." Publish it whole: the Docker condition is part of the claim. | [Purple_Team CLR-0001](https://github.com/zelon88/Purple_Team/blob/main/RECORDS/CLEARANCES/CLR-0001.md), checked against the HRConvert2 version the record names. Barred wording is in the record. | 2026-12-10 | `CLEARED` | CLR-0001 |
+| CLM-0012 | HRConvert2 uses no cookies, no database, no CDN, no analytics & no telemetry. | "HRConvert2 uses no cookies, no database, no CDN, no analytics & no telemetry. Its optional accounts sign in without cookies." | [Purple_Team CLR-0002](https://github.com/zelon88/Purple_Team/blob/main/RECORDS/CLEARANCES/CLR-0002.md), checked against the HRConvert2 version the record names. Barred wording is in the record. | 2026-12-10 | `CLEARED` | CLR-0002 |
 | CLM-0013 | Purple_Team is public: a Quality Manual, 7 SOPs, 3 work instructions, 15 nonconformance reports, 3 CAPAs & 3 audits. | "Our quality system is public, with its failures written down" | [Purple_Team repository](https://github.com/zelon88/Purple_Team) tree. Counts move; quote them with the date. | 2026-12-10 | `VERIFIED` | n/a |
 | CLM-0014 | HonestRepair Software was formerly Honest PC Repair. | "Honest PC Repair is now HonestRepair Software" | The Owner, announced 2026-12-08 | 2026-12-10 | `SOURCED` | n/a |
 | CLM-0015 | HRConvert2 converts 3D models & CAD drawings, including STL, OBJ, 3MF, FBX & DXF. | "Converts 3D models & CAD drawings, including STL, OBJ, 3MF & DXF" | HRConvert2 README, format tables. Not tested by Town_Crier. | 2026-12-10 | `SOURCED` | n/a |
@@ -54,9 +56,19 @@ A number older than 31 days is re-checked before it is used. Figures that move, 
 
 *Independently audited* & *audited by experts*. Purple_Team audits our own work. An outside review is a plan, not a fact.
 
+## Clearances lapse
+
+A clearance is checked against the version its record names. Purple_Team's records say it ends in three ways:
+
+- A release does not re-confirm it. It lapses when that release is pushed.
+- An open NCR or hold contradicts it. It is suspended until that record closes.
+- On 1 January each year.
+
+Before any post, email or application uses a `CLEARED` claim, open its record. If it is not `CLEARED`, the claim comes down & its status here becomes `SUSPENDED`.
+
 ## Adding a claim
 
 1. Add a row with the next free `CLM-` number. Never reuse one.
 2. Name a source anyone can open, & the date you read it.
 3. Write the exact wording it allows.
-4. If it is about what the software does or does not do for security or privacy, mark it `PENDING` & stop. Purple_Team clears it.
+4. If it is about what the software does or does not do for security or privacy, mark it `PENDING` & stop. Purple_Team clears it. Once a `CLR-` record exists, mark it `CLEARED`, copy the record's wording word for word & put the record's ID in *Cleared by*. Barred wording stays in the record, & Town_Crier does not use it.

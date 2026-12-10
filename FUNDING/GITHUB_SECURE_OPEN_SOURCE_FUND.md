@@ -15,8 +15,8 @@ Applications are taken on a rolling basis, & one submission covers every upcomin
 2. **Training & self-rating.** Add any formal security training to that field. The draft picks *High* for security understanding, because the project's own records back it, but it is the Owner's self-assessment.
 3. **AI disclosure.** The answers say plainly that development & quality control are AI-assisted under written procedures the Owner approves. Purple_Team's public `AGENTS.md` already says so, so the form should match it.
 4. **The $10,000 split.** The amounts in the funding plan are placeholders. Change them to what you would really do.
-5. **Two claims are `PENDING`.** The Project description says every converter runs in a sandbox, & that HRConvert2 uses no cookies, databases, third-party connections or analytics. Those are [CLM-0011 & CLM-0012](../CLAIMS/CLAIMS_REGISTER.md), & Purple_Team has not cleared either. Under the [Charter](../CHARTER.md) this draft is held until it does. The sandbox wording must also carry its condition: the README says the Docker image needs `SYS_ADMIN` to build the sandbox.
-6. **Numbers & advisories.** Stars, forks, releases & pulls are as of 2026-12-10. Re-check them on the day you submit, & check the advisory list below against the repository's published list.
+5. **Security wording is Purple_Team's.** The Project description uses the wording QC cleared for the sandbox ([CLM-0011](../CLAIMS/CLAIMS_REGISTER.md), CLR-0001) & for cookies, database, CDN, analytics & telemetry (CLM-0012, CLR-0002), word for word. Two phrases from the first draft had no clearance & are cut: *uploads are scanned first by ScanCore* & *security-first PHP foundation*. Ask QC to clear them if you want them back. Three more are cut because the records bar them: *files never leave it*, *every converter runs inside a sandbox* & *no third-party connections*. The sandbox paragraph repeats the README's Docker command, which NCR-0018 questions. Wait for NCR-0018 to close before you paste it.
+6. **Numbers & advisories.** Stars, forks, releases & pulls are as of 2026-12-10. Re-check them on the day you submit, & check the advisory list below against the repository's published list. Open CLR-0001 & CLR-0002 too. If either is not `CLEARED` that day, the sentences that rest on it come out.
 7. **Program time.** A selected project commits about 20 hours: 15 over three weeks, then 2.5 at each of the 6 & 12 month check-ins. Sessions run on Pacific time. The form's agreement asks you to attend at least 80% of program modules with your camera on. The program page, as stored on 6 Nov 2026, does not say whether sessions are recorded or can be made up. Ask GitHub before you commit.
 8. **Governance.** The program wants a clear governance structure before kickoff. Purple_Team's Quality Manual covers roles, & a short `GOVERNANCE.md` in the HRConvert2 repository would give you something to point at.
 
@@ -45,11 +45,11 @@ The dropdowns & one-line answers, in the order the form asks them. The long answ
 
 ## Project description
 
-HRConvert2 is a self-hosted web application, not a library. It converts hundreds of file formats on the user's own server, so files never leave it.
+HRConvert2 is a self-hosted web application, not a library. It converts hundreds of file formats on the user's own server.
 
-It is built to face the public internet. Every converter runs inside an operating-system sandbox, & uploads are scanned first by ScanCore, our bundled open source scanner. It ships in 26 languages, as a Docker image or a direct install, & runs on hardware as small as a Raspberry Pi.
+HRConvert2 runs its file converters inside a bubblewrap sandbox. A server that cannot build the sandbox refuses those conversions by default. In Docker, start the container with `--cap-add SYS_ADMIN` so it can build the sandbox. Without it, most converters are refused & the rest run unprotected, with a warning.
 
-It runs on the HRProprietary Engine, our security-first PHP foundation, & follows one rule: no cookies, no databases, no third-party connections & no analytics. It has been developed in the open since February 2018. GitHub shows 1,406 stars, 82 forks & 23 releases, & Docker Hub shows 50K+ pulls.
+It ships in 26 languages, as a Docker image or a direct install, & runs on hardware as small as a Raspberry Pi. HRConvert2 uses no cookies, no database, no CDN, no analytics & no telemetry. Its optional accounts sign in without cookies. It runs on the HRProprietary Engine, our PHP foundation. It has been developed in the open since February 2018. GitHub shows 1,406 stars, 82 forks & 23 releases, & Docker Hub shows 50K+ pulls.
 
 ## External impact of a security issue
 
@@ -76,7 +76,7 @@ I am applying because fixing flaws one at a time is not enough. The Purple Team 
 
 ## Positive ecosystem impact
 
-HRConvert2 shows that untrusted file conversion can be made safer with ordinary tools, & its sandbox profiles, egress filter & dependency approval manifest are all open for others to reuse.
+HRConvert2 shows how untrusted file conversion can be sandboxed with ordinary tools, & its sandbox profiles & dependency approval manifest are open for others to reuse.
 
 When I find defects in the converters it depends on, I report them to their maintainers. Until a fix ships upstream I carry a patched fork, public at github.com/zelon88/PyMeshLab & github.com/zelon88/vcglib, & I point back to the stock package once upstream fixes it. The written procedures, nonconformance records & test tools live in a public repository, Purple_Team, so other small projects can copy the method.
 
@@ -96,7 +96,7 @@ Better security here also protects the people who run it, & everything else on t
 
 ## Claims used
 
-[CLM-0001](../CLAIMS/CLAIMS_REGISTER.md) to CLM-0012. CLM-0011 & CLM-0012 are `PENDING`; see *Before you submit*, item 5.
+[CLM-0001](../CLAIMS/CLAIMS_REGISTER.md) to CLM-0012. CLM-0011 & CLM-0012 are `CLEARED` as CLR-0001 & CLR-0002; see *Before you submit*, item 5.
 
 ## Sources
 

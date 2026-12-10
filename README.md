@@ -28,7 +28,7 @@ HonestRepair is small. There is one maintainer, no capital, no ad budget and a p
 Three rules hold everywhere:
 
 - **🔔 Every claim traces to evidence.** A number, a feature or a security property is used only if the [Claims Register](CLAIMS/CLAIMS_REGISTER.md) lists where anyone can check it.
-- **🔕 We never track anyone.** No cookies, databases, third-party connections or analytics, in the products or in how we promote them.
+- **🔕 We never track anyone.** How we promote uses no cookies, no analytics & no tracking links. For HRConvert2, in Purple_Team's cleared wording: no cookies, no database, no CDN, no analytics & no telemetry. Its optional accounts sign in without cookies.
 - **🤐 We never announce what is still embargoed.** Nothing under coordinated disclosure is mentioned, counted or hinted at.
 
 ---
@@ -64,7 +64,7 @@ The team that builds is never the team that verifies, and the team that tells is
 ## 📍 Where We Are
 
 - The charter is a **draft** until the Owner approves it.
-- No campaign has run yet. The [audience research](RESEARCH/AUDIENCES.md) is done & five campaigns are drafted: three for users & organisations, one for security people & one for developers. None is `ACTIVE`. Two run at a time, & two wait on Purple_Team.
+- No campaign has run yet. The [audience research](RESEARCH/AUDIENCES.md) is done & five campaigns are drafted: three for users & organisations, one for security people & one for developers. None is `ACTIVE`. Two run at a time. Purple_Team has cleared the sandbox & no-tracking claims for HRConvert2 (CLR-0001, CLR-0002).
 - The [GitHub Secure Open Source Fund](FUNDING/GITHUB_SECURE_OPEN_SOURCE_FUND.md) application is drafted & waits on the Owner.
 
 ---

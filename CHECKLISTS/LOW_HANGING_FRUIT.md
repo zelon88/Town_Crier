@@ -27,7 +27,7 @@ Eighteen small jobs that raise funding odds & visibility, ordered by effort. Non
 ## This month
 
 - [ ] Publish how-to one on a site you own, such as free GitHub Pages: *Self-host a file converter with Docker*. Cross-post it to Medium & dev.to with the canonical link pointing back to your site.
-- [ ] Publish how-to two for the security audience: *How HRConvert2 sandboxes untrusted files*. Keep anything still under coordinated disclosure out of it. Its sandbox claim is [CLM-0011](../CLAIMS/CLAIMS_REGISTER.md), which Purple_Team must clear first.
+- [ ] Publish how-to two for the security audience: *How HRConvert2 sandboxes untrusted files*. Keep anything still under coordinated disclosure out of it. Its sandbox claim is [CLM-0011](../CLAIMS/CLAIMS_REGISTER.md), cleared as CLR-0001: use that wording word for word, say nothing about network isolation & wait until NCR-0018 closes.
 - [ ] Submit HRConvert2 to awesome-selfhosted, the selfh.st app directory, AlternativeTo, & the app stores for CasaOS or ZimaOS, Unraid & Portainer.
 - [ ] Post on r/selfhosted & Show HN at the next HRConvert2 release. Lead with attacking your own converter in public & link Purple_Team. Stay at the keyboard for three hours after posting.
 - [ ] Turn the replies to the *who is using it* post into an `ADOPTERS.md`, with permission. It is evidence for grants & sponsors.
