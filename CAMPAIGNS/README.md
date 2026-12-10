@@ -8,15 +8,25 @@ One file per campaign, named `CAM-0001_SHORT_TITLE.md`, copied from [`TEMPLATE.m
 - **Budgeted in hours.** Each campaign names the hours it may take & a stop date. Running out of either closes it.
 - **Owner approves.** A campaign becomes `ACTIVE` only when the Owner says so in the pull request that activates it.
 - **Evidence first.** Every claim a campaign uses has a row in the [Claims Register](../CLAIMS/CLAIMS_REGISTER.md). A `PENDING` claim cannot be used.
+- **Re-check on the day.** Before a campaign goes `ACTIVE`, re-check Purple_Team's open holds & every number it uses. Re-check each number again if the campaign runs past 31 days.
 - **Measured with what we already have.** Stars, pulls, issues, sponsors & replies, read from GitHub & Docker Hub. No tracking links to count clicks.
 - **Closed means written up.** A closed campaign records what happened, including when nothing did.
 
+## The five
+
+Chosen from the [audience research](../RESEARCH/AUDIENCES.md). Three are for users & organisations, one is for security people & one is for developers.
+
+| ID | Title | Audience | Hours | Stop | Status |
+| :--- | :--- | :--- | :-: | :-: | :--- |
+| [CAM-0001](CAM-0001_IT_PROVIDERS.md) | A converter you can install for a client | IT service providers & consultants | 8 | 2027-01-31 | DRAFT |
+| [CAM-0002](CAM-0002_SCHOOLS.md) | A converter a school can run on its own server | School & district IT | 6 | 2027-03-31 | DRAFT |
+| [CAM-0003](CAM-0003_MAKERS.md) | Convert a 3D model without uploading it | Engineers & makers | 6 | 2027-02-15 | DRAFT |
+| [CAM-0004](CAM-0004_WHERE_FILES_GO.md) | Where do your files go? | Privacy-minded people & small offices | 6 | 2027-03-15 | DRAFT, held back in part |
+| [CAM-0005](CAM-0005_UNTRUSTED_FILES.md) | Converting files you do not trust | Developers | 10 | 2027-03-31 | DRAFT, held back in part |
+
 ## Next
 
-1. Work out who is most likely to support HonestRepair: schools, hospitals, local governments, engineers, security teams & developers.
-2. Pick the five best & write one small campaign for each: three for users & organisations, one for security people & one for developers.
-3. Run two at a time.
-
-| ID | Title | Audience | Status |
-| :--- | :--- | :--- | :--- |
-| | None yet. | | |
+1. **Start with CAM-0003 & CAM-0001.** Neither uses a held-back claim. CAM-0003 needs nothing prepared. CAM-0001 needs somewhere for a reply to land first: a *Work with me* page, an email address & a way to invoice at small amounts.
+2. **CAM-0002 follows in January,** when school budgets are planned. It takes the place of whichever of the first two closes.
+3. **CAM-0004 & CAM-0005 wait on Purple_Team.** Both need CLM-0011 cleared, & CAM-0004 also needs CLM-0012. The short form of CAM-0004 is true as written & can run sooner if the Owner wants it.
+4. **Run two at a time.** Close one before opening the next.

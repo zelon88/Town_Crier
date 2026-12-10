@@ -38,10 +38,21 @@ A number older than 31 days is re-checked before it is used. Figures that move, 
 | CLM-0012 | HRConvert2 uses no cookies, no database, no CDN, no analytics & no telemetry. | Not yet. The README also describes optional accounts, so the exact wording needs clearing. | HRConvert2 README | 2026-12-10 | `PENDING` | pending |
 | CLM-0013 | Purple_Team is public: a Quality Manual, 7 SOPs, 3 work instructions, 15 nonconformance reports, 3 CAPAs & 3 audits. | "Our quality system is public, with its failures written down" | [Purple_Team repository](https://github.com/zelon88/Purple_Team) tree. Counts move; quote them with the date. | 2026-12-10 | `VERIFIED` | n/a |
 | CLM-0014 | HonestRepair Software was formerly Honest PC Repair. | "Honest PC Repair is now HonestRepair Software" | The Owner, announced 2026-12-08 | 2026-12-10 | `SOURCED` | n/a |
+| CLM-0015 | HRConvert2 converts 3D models & CAD drawings, including STL, OBJ, 3MF, FBX & DXF. | "Converts 3D models & CAD drawings, including STL, OBJ, 3MF & DXF" | HRConvert2 README, format tables. Not tested by Town_Crier. | 2026-12-10 | `SOURCED` | n/a |
+| CLM-0016 | HRConvert2 runs as a Docker image, or installs directly on Debian or Ubuntu. | "A Docker image, or a direct install on Debian or Ubuntu" | HRConvert2 README, install sections | 2026-12-10 | `SOURCED` | n/a |
+| CLM-0017 | On 7 Mar 2025 the FBI's Denver office warned that agents were increasingly seeing criminals use free online document converters to load malware, including ransomware, onto victims' computers. | "In March 2025 the FBI's Denver office warned that criminals use free online document converters to load malware" | [FBI Denver, *FBI Denver Warns of Online File Converter Scam*](https://www.fbi.gov/contact-us/field-offices/denver/news/fbi-denver-warns-of-online-file-converter-scam), 2025-03-07 | 2026-12-10 | `VERIFIED` | n/a |
+| CLM-0018 | Cybernews researchers reported two online PDF sites exposing 89,062 uploaded files through an open cloud storage bucket, as of their 2024 report. | "In 2024, researchers at Cybernews found two online PDF sites leaking 89,062 uploaded files" | [Cybernews, *Online PDF maker leaks user-uploaded documents*](https://cybernews.com/security/online-pdf-maker-leaks-user-documents/). The count is as of that report. | 2026-12-10 | `VERIFIED` | n/a |
+| CLM-0019 | OWASP's cheat sheet on server-side document & media rendering recommends a throwaway sandbox for each conversion. | "OWASP recommends a throwaway sandbox for every conversion" | [OWASP, *Server-Side Document and Media Rendering Cheat Sheet*](https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Document_and_Media_Rendering_Cheat_Sheet.html) | 2026-12-10 | `VERIFIED` | n/a |
+| CLM-0020 | In 2018 CERT/CC documented Ghostscript `-dSAFER` sandbox bypasses that could let a remote, unauthenticated attacker run commands on a vulnerable system. | "In 2018 CERT/CC documented Ghostscript sandbox bypasses that could allow remote command execution" | [CERT/CC VU#332928](https://kb.cert.org/vuls/id/332928) | 2026-12-10 | `VERIFIED` | n/a |
+| CLM-0021 | The US Department of Education publishes guidance for schools on protecting student privacy when using online educational services, last updated February 2014. | "The US Department of Education publishes guidance for schools on student privacy & online services" | [studentprivacy.ed.gov guidance](https://studentprivacy.ed.gov/resources/protecting-student-privacy-while-using-online-educational-services-requirements-and-best) | 2026-12-10 | `VERIFIED` | n/a |
 
 ## Words we do not use
 
 *Unhackable*, *secure*, *military-grade*, *enterprise-grade*, *trusted by* (without permission), *thousands of users*, *50,000 downloads* & any count of people. We have pulls, stars & forks, & we call them that.
+
+*FERPA compliant*, *HIPAA compliant*, *GDPR compliant* & *certified*. Whether an organisation complies is its own decision, & its counsel's. We say what the software is & does, & never that it makes a school or a clinic compliant.
+
+*Independently audited* & *audited by experts*. Purple_Team audits our own work. An outside review is a plan, not a fact.
 
 ## Adding a claim
 

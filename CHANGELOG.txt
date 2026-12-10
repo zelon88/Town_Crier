@@ -17,3 +17,13 @@ Charter interfaces.
 -Charter: Interfaces section, no new product facts, open hold & urgent work guards, disputes go to the Owner.
 -Claims Register: Cleared by column.
 -AGENTS updated to match.
+
+--------------------
+COMMIT 12/10/2026
+Audience research & five campaigns.
+
+-RESEARCH/AUDIENCES.md: eight audiences ranked, with the evidence & what could not be confirmed.
+-Claims Register: CLM-0015 to CLM-0021, & the words *compliant*, *certified* & *independently audited* on the list we do not use.
+-CAMPAIGNS: CAM-0001 IT providers, CAM-0002 schools, CAM-0003 makers, CAM-0004 opsec, CAM-0005 developers. All DRAFT.
+-CAMPAIGNS/README: the five, the order to run them, & the re-check rule.
+-README: RESEARCH row & current state.
