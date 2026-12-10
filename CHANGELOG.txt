@@ -1,0 +1,11 @@
+--------------------
+COMMIT 12/10/2026
+Initial structure.
+
+-README, Charter (DRAFT), AGENTS.
+-Claims Register with 14 claims. Two are PENDING Purple_Team clearance.
+-Campaigns folder, rules & template. No campaigns yet.
+-Town_Crier logo & banner. Facebook cover & announcement image.
+-Funding approach & the GitHub Secure Open Source Fund application (DRAFT, FND-0001).
+-Funding & visibility checklist, 18 items.
+-LICENSE (GPLv3).
