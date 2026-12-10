@@ -9,3 +9,11 @@ Initial structure.
 -Funding approach & the GitHub Secure Open Source Fund application (DRAFT, FND-0001).
 -Funding & visibility checklist, 18 items.
 -LICENSE (GPLv3).
+
+--------------------
+COMMIT 12/10/2026
+Charter interfaces.
+
+-Charter: Interfaces section, no new product facts, open hold & urgent work guards, disputes go to the Owner.
+-Claims Register: Cleared by column.
+-AGENTS updated to match.
