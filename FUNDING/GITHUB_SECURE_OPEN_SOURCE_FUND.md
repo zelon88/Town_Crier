@@ -1,0 +1,108 @@
+# GitHub Secure Open Source Fund application
+
+**ID:** FND-0001
+**Status:** DRAFT
+**Owner:** Justin Grimes
+**Drafted:** 2026-12-10
+
+Draft answers for HRConvert2 on the general application form, written in the Owner's voice & ready to paste, field by field. Nothing here has been submitted.
+
+## Before you submit
+
+Applications are taken on a rolling basis, & one submission covers every upcoming session. Eight things need the Owner's call first.
+
+1. **Your own details.** Name, email, city, country, GitHub handle & the underrepresented-in-tech question are yours alone. They are left out below.
+2. **Training & self-rating.** Add any formal security training to that field. The draft picks *High* for security understanding, because the project's own records back it, but it is the Owner's self-assessment.
+3. **AI disclosure.** The answers say plainly that development & quality control are AI-assisted under written procedures the Owner approves. Purple_Team's public `AGENTS.md` already says so, so the form should match it.
+4. **The $10,000 split.** The amounts in the funding plan are placeholders. Change them to what you would really do.
+5. **Two claims are `PENDING`.** The Project description says every converter runs in a sandbox, & that HRConvert2 uses no cookies, databases, third-party connections or analytics. Those are [CLM-0011 & CLM-0012](../CLAIMS/CLAIMS_REGISTER.md), & Purple_Team has not cleared either. Under the [Charter](../CHARTER.md) this draft is held until it does. The sandbox wording must also carry its condition: the README says the Docker image needs `SYS_ADMIN` to build the sandbox.
+6. **Numbers & advisories.** Stars, forks, releases & pulls are as of 2026-12-10. Re-check them on the day you submit, & check the advisory list below against the repository's published list.
+7. **Program time.** A selected project commits about 20 hours: 15 over three weeks, then 2.5 at each of the 6 & 12 month check-ins. Sessions run on Pacific time. The form's agreement asks you to attend at least 80% of program modules with your camera on. The program page, as stored on 6 Nov 2026, does not say whether sessions are recorded or can be made up. Ask GitHub before you commit.
+8. **Governance.** The program wants a clear governance structure before kickoff. Purple_Team's Quality Manual covers roles, & a short `GOVERNANCE.md` in the HRConvert2 repository would give you something to point at.
+
+## Short fields
+
+The dropdowns & one-line answers, in the order the form asks them. The long answers follow.
+
+| Form field | Answer |
+| :--- | :--- |
+| Application type | General Application |
+| Referral details | N/A |
+| Email, name, city, state, country, GitHub handle | Yours to fill in |
+| Repository URL | https://github.com/zelon88/HRConvert2 |
+| License | GNU GPLv3. Other terms are negotiable on request. |
+| Core team size | One maintainer, me. GitHub lists six contributors. Development & quality control are AI-assisted under written procedures that I approve. |
+| Your role | Owner & sole maintainer. Lead developer of HonestRepair Software, Massachusetts, USA. |
+| Other maintainers or contributors joining | None |
+| Working full-time on the project | No |
+| Security lead or committee | Yes. The Purple Team is a standing function, separate from the builders, that audits every release & can hold one. It is one human & AI roles under written procedures. |
+| Security training | [Add any formal training or certifications.] In practice I run each release through a written process: planted-fault tests, an inspection by a reviewer who has not seen the build, & coordinated disclosure of upstream bugs. |
+| Security understanding level | High |
+| Funding received to date | None ($0) |
+| Underrepresented in tech | Yours to answer |
+| Referral source | None. General application. |
+| Project URLs | https://github.com/zelon88/zelon88, https://github.com/zelon88/Purple_Team, https://hub.docker.com/r/zelon88/hrconvert2 |
+
+## Project description
+
+HRConvert2 is a self-hosted web application, not a library. It converts hundreds of file formats on the user's own server, so files never leave it.
+
+It is built to face the public internet. Every converter runs inside an operating-system sandbox, & uploads are scanned first by ScanCore, our bundled open source scanner. It ships in 26 languages, as a Docker image or a direct install, & runs on hardware as small as a Raspberry Pi.
+
+It runs on the HRProprietary Engine, our security-first PHP foundation, & follows one rule: no cookies, no databases, no third-party connections & no analytics. It has been developed in the open since February 2018. GitHub shows 1,406 stars, 82 forks & 23 releases, & Docker Hub shows 50K+ pulls.
+
+## External impact of a security issue
+
+A flaw in HRConvert2 is a flaw on the server of everyone who runs it, & many of those servers face the public internet. The application accepts files from strangers & hands them to third-party converters, which is exactly the surface attackers use.
+
+The worst realistic outcome is remote command execution on the host, which exposes everything else on that machine & its network. Smaller flaws let one visitor read, delete or block another visitor's files. I do not know most of the people who run it, so they cannot easily audit my work or absorb my mistakes. Docker Hub shows 50K+ pulls of the image.
+
+## Reported security issues
+
+HRConvert2 has 10 published GitHub security advisories, dated 4 May to 10 Nov 2026: two critical, three high, three medium & two low. Each was fixed & published. The two critical ones allowed unauthenticated command execution.
+
+I am applying because fixing flaws one at a time is not enough. The Purple Team process I started this month exists to stop the next one, & this program would help me finish it.
+
+- GHSA-4cmg-x3g6-p322, high, 10 Nov 2026: an insufficient minimum 7-Zip version allowed symlink path traversal (zip-slip).
+- GHSA-mqvr-h4q5-chg9, low, 31 Oct 2026: a block comment bypassed rectifySCAD() line-prefix removal, an incomplete fix for GHSA-qcq3-837w-2c9c.
+- GHSA-mqqw-cx3x-cf7w, medium, 30 Oct 2026: an archive containing a symlink caused a persistent denial of service.
+- GHSA-hrq7-pfhf-r2fw, low, 2 Sep 2026: stored cross-site scripting through an uploaded SVG served from the same origin.
+- GHSA-4jp5-8jhf-cmgw, medium, 26 Aug 2026: server-side request forgery through unsandboxed LibreOffice conversion.
+- GHSA-qcq3-837w-2c9c, high, 5 Aug 2026: unauthenticated arbitrary file read through a sanitizeSCAD() bypass.
+- GHSA-wg57-wvw2-9cj8, critical, 3 Aug 2026: unauthenticated OS command injection through the order of operations in sanitizeString().
+- GHSA-qj74-5h4j-f368, high, 3 Aug 2026: anonymous cross-session file disclosure through predictable session hashes & web-served logs.
+- GHSA-cwc2-f9j8-x8m2, medium, 3 Aug 2026: file deletion never removed the web-served copy.
+- GHSA-f74g-4wj8-j35h (CVE-2026-44666), critical, 4 May 2026: missing sanitization enabled unauthenticated remote command execution.
+
+## Positive ecosystem impact
+
+HRConvert2 shows that untrusted file conversion can be made safer with ordinary tools, & its sandbox profiles, egress filter & dependency approval manifest are all open for others to reuse.
+
+When I find defects in the converters it depends on, I report them to their maintainers. Until a fix ships upstream I carry a patched fork, public at github.com/zelon88/PyMeshLab & github.com/zelon88/vcglib, & I point back to the stock package once upstream fixes it. The written procedures, nonconformance records & test tools live in a public repository, Purple_Team, so other small projects can copy the method.
+
+Better security here also protects the people who run it, & everything else on their servers.
+
+## Funding strategy & a plan for the $10,000
+
+**Existing sponsorship or funding strategy.** None yet. I have no recurring sponsors & no grants. The repositories list direct payment links, & I am setting up a GitHub Sponsors profile. Paid setup & support, & special licensing for companies that cannot use the GPL, are available on request.
+
+**How funding will help security outcomes.** Each item below closes an open item in my own records. The amounts are drafts.
+
+| Use | Amount | Security outcome |
+| :--- | :--- | :--- |
+| Outside review of the sandbox profiles & sign-in code | $4,000 | Someone other than me grades the two controls the product depends on. |
+| A sandbox-capable test host & an arm64 machine | $3,000 | The egress test, which stays open as NCR-0011 until it passes on a sandboxed host, & the arm64 tests can run. Neither runs in my workspace today. |
+| Maintainer time | $3,000 | I build the nonce-based script policy (ASP-0002), the control against script injection that is not built yet, & keep the patched upstream forks current. |
+
+## Claims used
+
+[CLM-0001](../CLAIMS/CLAIMS_REGISTER.md) to CLM-0012. CLM-0011 & CLM-0012 are `PENDING`; see *Before you submit*, item 5.
+
+## Sources
+
+- [Application form](https://docs.google.com/forms/d/e/1FAIpQLScDBalom0XhmJrvyI3kwD7dZ-dD4_uhmLNysVXtA8fH_WUKoA/viewform): the 29 fields & the eligibility terms.
+- [Program page](https://github.com/open-source/github-secure-open-source-fund): eligibility, the $10,000 in three tranches & the 20 hour commitment. The copy read was stored on 6 Nov 2026.
+- [HRConvert2 repository](https://github.com/zelon88/HRConvert2): 1,406 stars, 82 forks, 23 releases, GPL-3.0, created 24 Feb 2018, six listed contributors, read through the GitHub API on 10 Dec 2026.
+- [HRConvert2 security advisories](https://github.com/zelon88/HRConvert2/security/advisories): the ten published advisories, read through the GitHub API on 10 Dec 2026.
+- [Docker Hub page](https://hub.docker.com/r/zelon88/hrconvert2): shows 50K+, a count the page does not label.
+- [Purple_Team](https://github.com/zelon88/Purple_Team): the Quality Manual, seven SOPs & the nonconformance records.
