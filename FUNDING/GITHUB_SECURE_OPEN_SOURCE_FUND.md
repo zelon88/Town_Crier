@@ -36,7 +36,7 @@ The dropdowns & one-line answers, in the order the form asks them. The long answ
 | Other maintainers or contributors joining | None |
 | Working full-time on the project | No |
 | Security lead or committee | Yes. The Purple Team is a standing function, separate from the builders, that audits every release & can hold one. It is one human & AI roles under written procedures. |
-| Security training | [Add any formal training or certifications.] In practice I run each release through a written process: planted-fault tests, an inspection by a reviewer who has not seen the build, & coordinated disclosure of upstream bugs. |
+| Security training | [Add any formal training or certifications.] In practice I run each release through a written process: planted-fault tests, an inspection by a reviewer who has not seen the build, & coordinated disclosure of the flaws it finds. |
 | Security understanding level | High |
 | Funding received to date | None ($0) |
 | Underrepresented in tech | Yours to answer |
@@ -49,7 +49,7 @@ HRConvert2 is a self-hosted web application, not a library. It converts hundreds
 
 HRConvert2 runs its file converters inside a bubblewrap sandbox. A server that cannot build the sandbox refuses those conversions by default. In Docker, start the container with `--cap-add SYS_ADMIN` so it can build the sandbox. Without it, most converters are refused & the rest run unprotected, with a warning.
 
-It ships in 26 languages, as a Docker image or a direct install, & runs on hardware as small as a Raspberry Pi. HRConvert2 uses no cookies, no database, no CDN, no analytics & no telemetry. Its optional accounts sign in without cookies. It runs on the HRProprietary Engine, our PHP foundation. It has been developed in the open since February 2018. GitHub shows 1,406 stars, 82 forks & 23 releases, & Docker Hub shows 50K+ pulls.
+It ships in 26 languages, as a Docker image or a direct install, & runs on hardware as small as a Raspberry Pi. HRConvert2 uses no cookies, no database, no CDN, no analytics & no telemetry. Its optional accounts sign in without cookies. It runs on the HRProprietary Engine, our PHP foundation. It has been developed in the open since February 2018. GitHub shows 1,405 stars, 82 forks & 23 releases, & Docker Hub shows 50K+ pulls.
 
 ## External impact of a security issue
 
@@ -78,7 +78,7 @@ I am applying because fixing flaws one at a time is not enough. The Purple Team 
 
 HRConvert2 shows how untrusted file conversion can be sandboxed with ordinary tools, & its sandbox profiles & dependency approval manifest are open for others to reuse.
 
-When I find defects in the converters it depends on, I report them to their maintainers. Until a fix ships upstream I carry a patched fork, public at github.com/zelon88/PyMeshLab & github.com/zelon88/vcglib, & I point back to the stock package once upstream fixes it. The written procedures, nonconformance records & test tools live in a public repository, Purple_Team, so other small projects can copy the method.
+The written procedures, nonconformance records & test tools live in a public repository, Purple_Team, so other small projects can copy the method.
 
 Better security here also protects the people who run it, & everything else on their servers.
 
@@ -92,7 +92,7 @@ Better security here also protects the people who run it, & everything else on t
 | :--- | :--- | :--- |
 | Outside review of the sandbox profiles & sign-in code | $4,000 | Someone other than me grades the two controls the product depends on. |
 | A sandbox-capable test host & an arm64 machine | $3,000 | The egress test, which stays open as NCR-0011 until it passes on a sandboxed host, & the arm64 tests can run. Neither runs in my workspace today. |
-| Maintainer time | $3,000 | I build the nonce-based script policy (ASP-0002), the control against script injection that is not built yet, & keep the patched upstream forks current. |
+| Maintainer time | $3,000 | I build the nonce-based script policy (ASP-0002), the control against script injection that is not built yet. |
 
 ## Claims used
 
@@ -102,7 +102,7 @@ Better security here also protects the people who run it, & everything else on t
 
 - [Application form](https://docs.google.com/forms/d/e/1FAIpQLScDBalom0XhmJrvyI3kwD7dZ-dD4_uhmLNysVXtA8fH_WUKoA/viewform): the 29 fields & the eligibility terms.
 - [Program page](https://github.com/open-source/github-secure-open-source-fund): eligibility, the $10,000 in three tranches & the 20 hour commitment. The copy read was stored on 6 Nov 2026.
-- [HRConvert2 repository](https://github.com/zelon88/HRConvert2): 1,406 stars, 82 forks, 23 releases, GPL-3.0, created 24 Feb 2018, six listed contributors, read through the GitHub API on 10 Dec 2026.
+- [HRConvert2 repository](https://github.com/zelon88/HRConvert2): 1,405 stars, 82 forks, 23 releases, GPL-3.0, created 24 Feb 2018, six listed contributors, read through the GitHub API on 10 Dec 2026.
 - [HRConvert2 security advisories](https://github.com/zelon88/HRConvert2/security/advisories): the ten published advisories, read through the GitHub API on 10 Dec 2026.
 - [Docker Hub page](https://hub.docker.com/r/zelon88/hrconvert2): shows 50K+, a count the page does not label.
 - [Purple_Team](https://github.com/zelon88/Purple_Team): the Quality Manual, seven SOPs & the nonconformance records.

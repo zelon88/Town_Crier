@@ -37,3 +37,13 @@ Clearances CLR-0001 & CLR-0002.
 -CAM-0004 & CAM-0005: use the cleared wording & name what the records bar. Both wait on NCR-0018 before the sandbox paragraph goes out.
 -README, AGENTS, CHARTER, template, checklist & campaigns README: updated to match.
 
+--------------------
+COMMIT 12/10/2026
+CAM-0003 starts. Charter in force. Upstream embargo.
+
+-Charter: EFFECTIVE, approved by the Owner on 2026-12-10. Embargo rule now covers upstream projects: a defect in a dependency, a report to its maintainers & a patch or fork carried for it.
+-AGENTS & Claims Register: the same upstream rule.
+-Fund application: removed three passages the Owner flagged. Stars 1,405.
+-Claims Register: CLM-0001 stars 1,405. CLM-0015 corrected: 3MF & DXF are formats HRConvert2 writes, not reads.
+-CAM-0003 ACTIVE, with a post pack of three drafts, the checks before each post & a log. Template gains Started, Hours used & Log.
+

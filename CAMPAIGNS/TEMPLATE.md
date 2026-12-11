@@ -5,7 +5,9 @@
 **Status:** DRAFT
 **Owner:** Justin Grimes
 **Audience:** who this is for, in one line
-**Time budget:** hours, & the stop date
+**Started:** date, set when the Owner approves the pull request that activates it
+**Time budget:** hours of the Owner's own time, & the stop date
+**Hours used:** 0 of the budget
 
 ## Goal
 
@@ -36,6 +38,10 @@ Numbers the platforms already give the Owner. No tracking links.
 ## Pushback
 
 What the marketing manager objected to, & what the Owner decided. Write *none* if nothing was.
+
+## Log
+
+One line a day the campaign moves: the date, what happened & the Owner's hours so far.
 
 ## Result
 
