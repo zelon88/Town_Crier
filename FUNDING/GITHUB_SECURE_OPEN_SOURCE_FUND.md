@@ -94,7 +94,7 @@ Second, I want to learn how to build a script policy that holds up. The nonce-ba
 
 **Existing sponsorship or funding strategy.** None yet. I have no recurring sponsors & no grants. The repositories list direct payment links, & I am setting up a GitHub Sponsors profile. Paid setup & support, & special licensing for companies that cannot use the GPL, are available on request.
 
-**How funding will help security outcomes.** I will decide the split once the money is in hand. In order of priority, it would go to an outside review of the sandbox profiles & sign-in code, a sandbox-capable test host & an arm64 machine so the tests that cannot run today can run, including the network-access test (NCR-0011), & my time to build the script policy that is not built yet (ASP-0002). Each closes an open item in my own records.
+**How funding will help security outcomes.** I have no operating revenue & no salary, & this is my full-time job. The money would go, in order of priority, to the AI tooling that builds the software & runs the Purple Team, & to my time, which is the only thing paying for the open security work in my own records, including the script policy that is not built yet (ASP-0002).
 
 ## Claims used
 
