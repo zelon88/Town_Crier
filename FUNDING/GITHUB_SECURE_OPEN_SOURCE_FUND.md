@@ -76,11 +76,11 @@ I am applying because fixing flaws one at a time is not enough. The Purple Team 
 
 ## Positive ecosystem impact
 
-HRConvert2 shows how untrusted file conversion can be sandboxed with ordinary tools, & its sandbox profiles & dependency approval manifest are open for others to reuse.
+HRConvert2 runs on other people's servers, & many of them face the public internet, so each security improvement protects the people who run it & everything else on their machines. Every flaw I fix is published as an advisory, so operators can see what changed.
 
-The written procedures, nonconformance records & test tools live in a public repository, Purple_Team, so other small projects can copy the method.
+The sandbox profiles, the dependency approval manifest, & the written procedures, nonconformance records & test tools in Purple_Team are all public, so other small projects can copy the method. HRConvert2 is a thin application on a reusable engine, so security work done in the Engine is shared by every application built on it.
 
-Better security here also protects the people who run it, & everything else on their servers.
+In my opinion the largest effect is on trust. In March 2025 the FBI's Denver office warned that criminals use free online document converters to load malware. A converter people can trust on their own server gives them a reason not to upload their files to those.
 
 ## Area of security I most want to explore
 
@@ -104,7 +104,7 @@ Second, I want to learn how to build a script policy that holds up. The nonce-ba
 
 ## Claims used
 
-[CLM-0001](../CLAIMS/CLAIMS_REGISTER.md) to CLM-0012, & CLM-0022 to CLM-0026. CLM-0011 & CLM-0012 are `CLEARED` as CLR-0001 & CLR-0002; see *Before you submit*, item 5.
+[CLM-0001](../CLAIMS/CLAIMS_REGISTER.md) to CLM-0012, CLM-0017 & CLM-0022 to CLM-0026. CLM-0011 & CLM-0012 are `CLEARED` as CLR-0001 & CLR-0002; see *Before you submit*, item 5.
 
 ## Sources
 
@@ -114,3 +114,4 @@ Second, I want to learn how to build a script policy that holds up. The nonce-ba
 - [HRConvert2 security advisories](https://github.com/zelon88/HRConvert2/security/advisories): the ten published advisories, read through the GitHub API on 10 Dec 2026.
 - [Docker Hub page](https://hub.docker.com/r/zelon88/hrconvert2): shows 50K+, a count the page does not label.
 - [Purple_Team](https://github.com/zelon88/Purple_Team): the Quality Manual, seven SOPs & the nonconformance records.
+- [FBI Denver, *FBI Denver Warns of Online File Converter Scam*](https://www.fbi.gov/contact-us/field-offices/denver/news/fbi-denver-warns-of-online-file-converter-scam): the 7 March 2025 warning, CLM-0017.
