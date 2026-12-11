@@ -1,8 +1,10 @@
 # Claims Register
 
 **ID:** TC-REG-001
-**Status:** DRAFT
+**Status:** EFFECTIVE
 **Owner:** Justin Grimes
+
+This register has been `EFFECTIVE` since 2026-12-11, when the Owner approved it. That approves the register as the one place claims live. It clears no claim: each claim still carries its own status below, & a `PENDING`, `SUSPENDED` or `RETIRED` claim is not used.
 
 The only source of numbers & statements Town_Crier may use in public. If it is not here, it is not said.
 

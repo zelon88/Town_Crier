@@ -65,3 +65,11 @@ CAM-0001 prep pack. A fourth CAM-0003 draft.
 -Fund application: the answer on how funding helps security outcomes now names what the Owner's time goes to. The public copy says only that the project has no operating revenue.
 -Fund application: *existing sponsorship or funding strategy* & *how funding will help security outcomes* are now two separate answers. The first no longer says the repositories list direct payment links: the README lists none, & the funding file points to GitHub Sponsors only. Claims Register: CLM-0027 added.
 -FND-0001 is SUBMITTED, 2026-12-11, by the Owner. The README, the funding index & the checklist say so. The Claims Register's list of words we do not use gains *funded by*, *selected for* & *accepted into*, until GitHub says so in writing.
+
+--------------------
+COMMIT 12/11/2026
+The Owner approves the drafts as effective.
+
+-Claims Register (TC-REG-001) & audience research (TC-RES-001): EFFECTIVE, approved by the Owner on 2026-12-11. The register's note says approval clears no claim: each claim keeps its own status.
+-Charter: the document control rule covers the register & research. A campaign in DRAFT is waiting its turn, not unapproved.
+-README: Where We Are says so. The charter, AGENTS & the campaigns are unchanged. Campaigns stay DRAFT until the Owner activates one, & only two run at a time.

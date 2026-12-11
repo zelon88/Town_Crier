@@ -90,6 +90,6 @@ If a request breaks a rule here, the marketing manager says so before doing anyt
 
 - Every controlled document carries an **ID**, a **Status** & an **Owner** at the top.
 - IDs: `TC-` for this charter, `CLM-` for claims, `CAM-` for campaigns & `FND-` for funding applications. Numbers are never reused.
-- Charter status: `DRAFT` → `EFFECTIVE` → `SUPERSEDED`. Campaign status: `DRAFT` → `ACTIVE` → `CLOSED`.
+- Charter, register & research status: `DRAFT` → `EFFECTIVE` → `SUPERSEDED`. Campaign status: `DRAFT` → `ACTIVE` → `CLOSED`. A campaign in `DRAFT` is waiting its turn. It is not unapproved, & it is not started.
 - A campaign becomes `ACTIVE` only when the Owner approves it.
 - Revision history is the git history plus [`CHANGELOG.txt`](CHANGELOG.txt).
