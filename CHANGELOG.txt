@@ -63,3 +63,4 @@ CAM-0001 prep pack. A fourth CAM-0003 draft.
 -Fund application: the itemized funding table is out, at the Owner's direction. The plan names two priorities, the AI tooling & the Owner's time. Hardware & home internet are out. The public copy has no amounts. The Owner's own figures stay in the private copy.
 -Fund application: the answer to *Your role* is fuller.
 -Fund application: the answer on how funding helps security outcomes now names what the Owner's time goes to. The public copy says only that the project has no operating revenue.
+-Fund application: *existing sponsorship or funding strategy* & *how funding will help security outcomes* are now two separate answers. The first no longer says the repositories list direct payment links: the README lists none, & the funding file points to GitHub Sponsors only. Claims Register: CLM-0027 added.

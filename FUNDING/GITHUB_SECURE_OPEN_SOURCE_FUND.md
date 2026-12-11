@@ -90,15 +90,17 @@ I want to learn to test a sandbox from the attacker's side: what a converter can
 
 Second, I want to learn how to build a script policy that holds up. The nonce-based policy (ASP-0002) is the one control against script injection that I have not built yet.
 
-## Funding strategy & a plan for the $10,000
+## Existing sponsorship or funding strategy
 
-**Existing sponsorship or funding strategy.** None yet. I have no recurring sponsors & no grants. The repositories list direct payment links, & I am setting up a GitHub Sponsors profile. Paid setup & support, & special licensing for companies that cannot use the GPL, are available on request.
+No. The project has no operating revenue, no recurring sponsors & no grants. HRConvert2's funding file points to GitHub Sponsors, & I am still setting up that profile. My plan is to fund it from the people who use it: small donations from individuals, & paid setup & support for IT providers who install it for clients. Companies that cannot use the GPL can ask for other licensing terms. I have started a written marketing plan in a public repository, Town_Crier, but none of it has produced income yet.
 
-**How funding will help security outcomes.** The project has no operating revenue, so the security work in my own records gets only the hours I can spare. Funding would pay, in order of priority, for my time & for the AI tooling that builds the software & runs the Purple Team. My time goes to the nonce-based script policy (ASP-0002), the control against script injection that is not built yet; renewing every dependency approval each year; working down the open nonconformance records; & fixing & publishing any flaw reported to me, as I have for the ten so far. The tooling keeps running the AI roles that build the software & run the Purple Team's inspection of every release.
+## How funding will help security outcomes
+
+Funding turns security work that now gets only the hours I can spare into full-time work for a year. Funding would pay, in order of priority, for my time & for the AI tooling that builds the software & runs the Purple Team. My time goes to the nonce-based script policy (ASP-0002), the control against script injection that is not built yet; renewing every dependency approval each year; working down the open nonconformance records; & fixing & publishing any flaw reported to me, as I have for the ten so far. The tooling keeps running the AI roles that build the software & run the Purple Team's inspection of every release.
 
 ## Claims used
 
-[CLM-0001](../CLAIMS/CLAIMS_REGISTER.md) to CLM-0012, CLM-0017 & CLM-0022 to CLM-0026. CLM-0011 & CLM-0012 are `CLEARED` as CLR-0001 & CLR-0002; see *Before you submit*, item 5.
+[CLM-0001](../CLAIMS/CLAIMS_REGISTER.md) to CLM-0012, CLM-0017 & CLM-0022 to CLM-0027. CLM-0011 & CLM-0012 are `CLEARED` as CLR-0001 & CLR-0002; see *Before you submit*, item 5.
 
 ## Sources
 

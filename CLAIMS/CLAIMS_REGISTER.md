@@ -52,6 +52,7 @@ A number older than 31 days is re-checked before it is used. Figures that move, 
 | CLM-0024 | HRConvert2 documents its error messages in a catalogue. | "It documents its error messages in a catalogue" | HRConvert2 `Documentation/ERROR_DESCRIPTIONS.txt`. Not read in full. Do not say *all* or *every*. | 2026-12-10 | `HEDGED` | n/a |
 | CLM-0025 | HRConvert2's installer sets up its dependencies, storage, AppArmor profile, PHP & systemd units, & it has commands that repair permissions & configuration. | "An installer that sets up its dependencies, storage, AppArmor profile, PHP & systemd units, & commands that repair permissions & configuration" | HRConvert2 README, install section & the `convertCore.php` command list (`-fp`, `--config --repair`). Not tested by Town_Crier. | 2026-12-10 | `SOURCED` | n/a |
 | CLM-0026 | HRConvert2's README says to install it where only root can change it. | "Its README tells you to install it where only root can change it" | HRConvert2 README, install section. Say what the README tells you to do. Do not say the install is *secure* or *completely* anything. | 2026-12-10 | `HEDGED` | n/a |
+| CLM-0027 | HRConvert2's `.github/FUNDING.yml` points to GitHub Sponsors for zelon88. | "HRConvert2's funding file points to GitHub Sponsors" | HRConvert2 `.github/FUNDING.yml`, line `github: [zelon88]`, read 2026-12-11. The README lists no payment link, so do not say the repository lists payment links. Whether the Sponsors profile is live is not checked. | 2026-12-11 | `VERIFIED` | n/a |
 
 ## Words we do not use
 
