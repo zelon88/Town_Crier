@@ -28,6 +28,7 @@ Pick up to three. I did not confirm any of these as open to a maintainer's own p
 | FreeCAD forum, forum.freecad.org | Nothing. The rules page sits behind bot protection. | The forum rules & which section fits | Owner reads the rules & decides. Draft B. |
 | OpenSCAD discussion mailing list | [openscad.org/community](https://openscad.org/community.html) lists it. Posts are plain text & you subscribe first. | Any posting rules | Optional. Draft C. |
 | Lemmy CAD communities, such as !cad@lemmy.world | A [directory page](https://activitypub.space/category/3dprinting@lemmy.world) says they exist. | Their rules | Owner reads them & decides. Use Draft A or B, reworded. |
+| A Raspberry Pi community, such as r/raspberry_pi | Nothing. My tools cannot open Reddit. | The current rules | Optional. Owner reads them & decides. Draft D. |
 | Show HN | [The Show HN rules](https://news.ycombinator.com/showhn.html), read on 2026-12-10: the project must be something people can run, asking friends to upvote is not allowed, landing pages & fundraisers do not qualify, & minor version updates are usually not enough. | n/a | **Not for this campaign.** It is a one-shot & its audience is developers. Kept for CAM-0005. |
 | r/selfhosted | A [third-party mirror of its rules](https://axebps-redlib.hf.space/r/selfhosted/wiki/rules), undated. Own-project posts need disclosure & real participation. Tools are allowed on Wednesdays with the right flair. | Whether the mirror is current | **Not for this campaign.** Its audience is self-hosters, not makers. |
 
@@ -60,6 +61,16 @@ Pick up to three. I did not confirm any of these as open to a maintainer's own p
 > https://github.com/zelon88/HRConvert2
 >
 > If it fails on a model, tell me the format.
+
+## Draft D: a Raspberry Pi community
+
+**Title:** A self-hosted file converter that runs on a Pi, 3D model formats included (I'm the maintainer)
+
+> I maintain HRConvert2, a GPL-3.0 file converter you run yourself, & it runs on a Raspberry Pi. It handles 530+ formats. For 3D models it reads STL, OBJ, FBX, glTF & more, & writes those plus 3MF & DXF. You can run it from a Docker image or install it directly on Debian or Ubuntu.
+>
+> https://github.com/zelon88/HRConvert2 (1,405 stars on GitHub)
+>
+> If you try it on a Pi, I'd like to hear how it went.
 
 **Claims used, all drafts:** CLM-0001, CLM-0004, CLM-0008, CLM-0010, CLM-0015, CLM-0016.
 

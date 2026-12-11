@@ -31,6 +31,8 @@ HRConvert2 is a file converter you run on your own server, instead of sending fi
 
 **Claims used:** CLM-0003, CLM-0004, CLM-0005, CLM-0008, CLM-0016, CLM-0017.
 
+What must be settled before activation, the *Work with me* page & the community post are in the [prep pack](CAM-0001_POSTS.md).
+
 ## Where & how
 
 - **One to one.** The Owner names up to 10 providers or consultants he already knows or has worked with. The Owner sends each email himself, from his own address, a few days apart. No lists, no bulk sends.

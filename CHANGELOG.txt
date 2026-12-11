@@ -47,3 +47,10 @@ CAM-0003 starts. Charter in force. Upstream embargo.
 -Claims Register: CLM-0001 stars 1,405. CLM-0015 corrected: 3MF & DXF are formats HRConvert2 writes, not reads.
 -CAM-0003 ACTIVE, with a post pack of three drafts, the checks before each post & a log. Template gains Started, Hours used & Log.
 
+--------------------
+COMMIT 12/11/2026
+CAM-0001 prep pack. A fourth CAM-0003 draft.
+
+-CAM-0001_POSTS.md: the four things the Owner settles before CAM-0001 can go ACTIVE, the email unchanged, a Work with me page draft, an optional provider community post & what not to say. CAM-0001 stays DRAFT.
+-CAM-0001: links the prep pack.
+-CAM-0003_POSTS.md: Draft D for a Raspberry Pi community, with a Where row. It asks how it went, not for issues.
