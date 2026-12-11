@@ -19,7 +19,7 @@ Engineers & makers are the clearest case of individuals who fund their own tools
 
 ## What it says
 
-HRConvert2 converts 3D models on your own machine: STL, OBJ, FBX, glTF & more in, & those plus 3MF & DXF out. It runs on a Raspberry Pi or a Docker host, & it is free software.
+HRConvert2 converts 3D models on your own machine: STL, OBJ, FBX, glTF & more in, & those plus 3MF & DXF out. It installs from a Docker image or directly on Debian or Ubuntu, & it is free software.
 
 The drafts, where to post them & the checks before each post are in the [post pack](CAM-0003_POSTS.md). Each venue gets its own text.
 

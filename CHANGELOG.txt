@@ -48,9 +48,12 @@ CAM-0003 starts. Charter in force. Upstream embargo.
 -CAM-0003 ACTIVE, with a post pack of three drafts, the checks before each post & a log. Template gains Started, Hours used & Log.
 
 --------------------
-COMMIT 12/11/2026
+COMMIT 12/10/2026
 CAM-0001 prep pack. A fourth CAM-0003 draft.
 
 -CAM-0001_POSTS.md: the four things the Owner settles before CAM-0001 can go ACTIVE, the email unchanged, a Work with me page draft, an optional provider community post & what not to say. CAM-0001 stays DRAFT.
 -CAM-0001: links the prep pack.
--CAM-0003_POSTS.md: Draft D for a Raspberry Pi community, with a Where row. It asks how it went, not for issues.
+-CAM-0003_POSTS.md: Draft D for a Raspberry Pi community, with a Where row. It asks how it went, not for issues. Draft D is on HOLD until the Owner has run it on a Pi.
+-Claims Register: CLM-0010 is now HEDGED. The README lists a Raspberry Pi Model B+ as the minimum hardware, & the Docker image's architectures are not shown. The Pi line is out of drafts A & C, the CAM-0003 text & the fund application.
+-AGENTS: how other assistants' pull requests are handled.
+-CAM-0001_POSTS.md: dates follow the Owner's local date.

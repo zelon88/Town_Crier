@@ -28,7 +28,7 @@ Pick up to three. I did not confirm any of these as open to a maintainer's own p
 | FreeCAD forum, forum.freecad.org | Nothing. The rules page sits behind bot protection. | The forum rules & which section fits | Owner reads the rules & decides. Draft B. |
 | OpenSCAD discussion mailing list | [openscad.org/community](https://openscad.org/community.html) lists it. Posts are plain text & you subscribe first. | Any posting rules | Optional. Draft C. |
 | Lemmy CAD communities, such as !cad@lemmy.world | A [directory page](https://activitypub.space/category/3dprinting@lemmy.world) says they exist. | Their rules | Owner reads them & decides. Use Draft A or B, reworded. |
-| A Raspberry Pi community, such as r/raspberry_pi | Nothing. My tools cannot open Reddit. | The current rules | Optional. Owner reads them & decides. Draft D. |
+| A Raspberry Pi community, such as r/raspberry_pi | Nothing. My tools cannot open Reddit. | The current rules | Optional, & **held**. Owner reads the rules, runs it on a Pi himself & decides. Draft D. |
 | Show HN | [The Show HN rules](https://news.ycombinator.com/showhn.html), read on 2026-12-10: the project must be something people can run, asking friends to upvote is not allowed, landing pages & fundraisers do not qualify, & minor version updates are usually not enough. | n/a | **Not for this campaign.** It is a one-shot & its audience is developers. Kept for CAM-0005. |
 | r/selfhosted | A [third-party mirror of its rules](https://axebps-redlib.hf.space/r/selfhosted/wiki/rules), undated. Own-project posts need disclosure & real participation. Tools are allowed on Wednesdays with the right flair. | Whether the mirror is current | **Not for this campaign.** Its audience is self-hosters, not makers. |
 
@@ -36,7 +36,7 @@ Pick up to three. I did not confirm any of these as open to a maintainer's own p
 
 **Title:** A free, open-source converter for 3D model files that you run yourself
 
-> I'm the maintainer of HRConvert2, a GPL-3.0 file converter you run on your own machine. For 3D models it reads STL, OBJ, FBX, glTF & more, & writes those plus 3MF & DXF. That is one corner of the 530+ formats it handles. It installs from a Docker image or directly on Debian or Ubuntu, & it runs on a Raspberry Pi.
+> I'm the maintainer of HRConvert2, a GPL-3.0 file converter you run on your own machine. For 3D models it reads STL, OBJ, FBX, glTF & more, & writes those plus 3MF & DXF. That is one corner of the 530+ formats it handles. It installs from a Docker image or directly on Debian or Ubuntu.
 >
 > https://github.com/zelon88/HRConvert2 (1,405 stars on GitHub)
 >
@@ -56,7 +56,7 @@ Pick up to three. I did not confirm any of these as open to a maintainer's own p
 
 **Subject:** HRConvert2, a self-hosted converter for STL & other 3D formats (maintainer here)
 
-> Hello, I maintain HRConvert2, a GPL-3.0 converter you install yourself. If you export STL from OpenSCAD & want 3MF, OBJ or DXF out, it writes those, & it handles 530+ formats in all. It runs from a Docker image, a Debian or Ubuntu install or a Raspberry Pi.
+> Hello, I maintain HRConvert2, a GPL-3.0 converter you install yourself. If you export STL from OpenSCAD & want 3MF, OBJ or DXF out, it writes those, & it handles 530+ formats in all. It runs from a Docker image or a Debian or Ubuntu install.
 >
 > https://github.com/zelon88/HRConvert2
 >
@@ -64,13 +64,15 @@ Pick up to three. I did not confirm any of these as open to a maintainer's own p
 
 ## Draft D: a Raspberry Pi community
 
-**Title:** A self-hosted file converter that runs on a Pi, 3D model formats included (I'm the maintainer)
+**HOLD.** Do not post until the Owner has run HRConvert2 on a real Pi himself. The README lists a Raspberry Pi Model B+ as the *minimum* hardware, nothing has tested it, & the Docker Hub page does not show which CPU architectures the image is built for. A reader with a newer Pi will try the Docker image first. Once the Owner has run it, he says in his own words which model he used & what he saw, & the CLM-0010 row is updated with that.
 
-> I maintain HRConvert2, a GPL-3.0 file converter you run yourself, & it runs on a Raspberry Pi. It handles 530+ formats. For 3D models it reads STL, OBJ, FBX, glTF & more, & writes those plus 3MF & DXF. You can run it from a Docker image or install it directly on Debian or Ubuntu.
+**Title:** HRConvert2, a self-hosted file converter: has anyone tried it on a Pi? (I'm the maintainer)
+
+> I maintain HRConvert2, a GPL-3.0 file converter you run yourself. Its README lists a Raspberry Pi Model B+ as the minimum hardware. [Owner adds what he saw on his own Pi.] It handles 530+ formats. For 3D models it reads STL, OBJ, FBX, glTF & more, & writes those plus 3MF & DXF. You can run it from a Docker image or install it directly on Debian or Ubuntu.
 >
 > https://github.com/zelon88/HRConvert2 (1,405 stars on GitHub)
 >
-> If you try it on a Pi, I'd like to hear how it went.
+> If you try it on a Pi, tell me which model & how it went.
 
 **Claims used, all drafts:** CLM-0001, CLM-0004, CLM-0008, CLM-0010, CLM-0015, CLM-0016.
 
@@ -82,3 +84,4 @@ Pick up to three. I did not confirm any of these as open to a maintainer's own p
 - A speed, accuracy or quality figure, or *lossless*.
 - *Secure*, *safe* or *private*, anything about network isolation, & *your files never leave your server*. The Purple_Team records bar them.
 - A count of people, & *thousands of users*.
+- That it runs on a Raspberry Pi, or that the Docker image runs on ARM. Only the README's own wording is allowed, until the Owner has tested it.

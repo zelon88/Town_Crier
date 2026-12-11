@@ -3,7 +3,7 @@
 **Campaign:** [CAM-0001](CAM-0001_IT_PROVIDERS.md)
 **Status:** DRAFT
 **Owner:** Justin Grimes
-**Drafted:** 2026-12-11
+**Drafted:** 2026-12-10
 
 What CAM-0001 needs before the Owner can approve it, & the drafts he sends himself once it is approved. Nothing here has been sent or posted. CAM-0001 stays `DRAFT` in this pull request: the campaign's own pushback says not to activate it until a reply has somewhere to land.
 
@@ -19,7 +19,7 @@ The Owner settles all four. Each is his alone under the Charter, section 4.
 Then, on the day it is activated:
 
 - **Re-check the numbers** the email uses against the [register](../CLAIMS/CLAIMS_REGISTER.md): CLM-0004, CLM-0005, CLM-0008, CLM-0016 & CLM-0017. None moves often, but CLM-0017's page should still be up.
-- **Check Purple_Team's `RECORDS/HOLDS`.** On 2026-12-11 no hold was open on HRConvert2.
+- **Check Purple_Team's `RECORDS/HOLDS`.** On 2026-12-10 no hold was open on HRConvert2.
 - **No `CLEARED` claim is used,** so the clearances that lapse on 1 January do not touch this campaign.
 - **Two at a time.** With CAM-0003 running, CAM-0001 is the second. Nothing else may be `ACTIVE` while both run.
 

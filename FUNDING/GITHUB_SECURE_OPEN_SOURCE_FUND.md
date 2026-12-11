@@ -49,7 +49,7 @@ HRConvert2 is a self-hosted web application, not a library. It converts hundreds
 
 HRConvert2 runs its file converters inside a bubblewrap sandbox. A server that cannot build the sandbox refuses those conversions by default. In Docker, start the container with `--cap-add SYS_ADMIN` so it can build the sandbox. Without it, most converters are refused & the rest run unprotected, with a warning.
 
-It ships in 26 languages, as a Docker image or a direct install, & runs on hardware as small as a Raspberry Pi. HRConvert2 uses no cookies, no database, no CDN, no analytics & no telemetry. Its optional accounts sign in without cookies. It runs on the HRProprietary Engine, our PHP foundation. It has been developed in the open since February 2018. GitHub shows 1,405 stars, 82 forks & 23 releases, & Docker Hub shows 50K+ pulls.
+It ships in 26 languages, as a Docker image or a direct install, & its README lists a Raspberry Pi Model B+ as the minimum hardware. HRConvert2 uses no cookies, no database, no CDN, no analytics & no telemetry. Its optional accounts sign in without cookies. It runs on the HRProprietary Engine, our PHP foundation. It has been developed in the open since February 2018. GitHub shows 1,405 stars, 82 forks & 23 releases, & Docker Hub shows 50K+ pulls.
 
 ## External impact of a security issue
 
