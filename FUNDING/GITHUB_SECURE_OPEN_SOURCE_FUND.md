@@ -14,7 +14,7 @@ Applications are taken on a rolling basis, & one submission covers every upcomin
 1. **Your own details.** Name, email, city, country, GitHub handle & the underrepresented-in-tech question are yours alone. They are left out below.
 2. **Training & self-rating.** Add any formal security training to that field. The draft picks *High* for security understanding, because the project's own records back it, but it is the Owner's self-assessment.
 3. **AI disclosure.** The answers say plainly that development & quality control are AI-assisted under written procedures the Owner approves. Purple_Team's public `AGENTS.md` already says so, so the form should match it.
-4. **The $10,000 split.** The amounts in the funding plan are placeholders. Change them to what you would really do.
+4. **The $10,000 plan.** The funding plan has no amounts, on purpose. It names priorities only. Change them if they no longer match what you would do.
 5. **Security wording is Purple_Team's.** The Project description uses the wording QC cleared for the sandbox ([CLM-0011](../CLAIMS/CLAIMS_REGISTER.md), CLR-0001) & for cookies, database, CDN, analytics & telemetry (CLM-0012, CLR-0002), word for word. Two phrases from the first draft had no clearance & are cut: *uploads are scanned first by ScanCore* & *security-first PHP foundation*. Ask QC to clear them if you want them back. Also cut, because nothing in the records backs the wording: *fully audited supply chain*, *calibrated build tooling*, *all potential error messages* & *completely root-owned*. Three more are cut because the records bar them: *files never leave it*, *every converter runs inside a sandbox* & *no third-party connections*. The sandbox paragraph repeats the README's Docker command, which NCR-0018 questions. Wait for NCR-0018 to close before you paste it.
 6. **Numbers & advisories.** Stars, forks, releases & pulls are as of 2026-12-10. Re-check them on the day you submit, & check the advisory list below against the repository's published list. Open CLR-0001 & CLR-0002 too. If either is not `CLEARED` that day, the sentences that rest on it come out.
 7. **Program time.** A selected project commits about 20 hours: 15 over three weeks, then 2.5 at each of the 6 & 12 month check-ins. Sessions run on Pacific time. The form's agreement asks you to attend at least 80% of program modules with your camera on. The program page, as stored on 6 Nov 2026, does not say whether sessions are recorded or can be made up. Ask GitHub before you commit.
@@ -94,13 +94,7 @@ Second, I want to learn how to build a script policy that holds up. The nonce-ba
 
 **Existing sponsorship or funding strategy.** None yet. I have no recurring sponsors & no grants. The repositories list direct payment links, & I am setting up a GitHub Sponsors profile. Paid setup & support, & special licensing for companies that cannot use the GPL, are available on request.
 
-**How funding will help security outcomes.** Each item below closes an open item in my own records. The amounts are drafts.
-
-| Use | Amount | Security outcome |
-| :--- | :--- | :--- |
-| Outside review of the sandbox profiles & sign-in code | $4,000 | Someone other than me grades the two controls the product depends on. |
-| A sandbox-capable test host & an arm64 machine | $3,000 | The egress test, which stays open as NCR-0011 until it passes on a sandboxed host, & the arm64 tests can run. Neither runs in my workspace today. |
-| Maintainer time | $3,000 | I build the nonce-based script policy (ASP-0002), the control against script injection that is not built yet. |
+**How funding will help security outcomes.** I will decide the split once the money is in hand. In order of priority, it would go to an outside review of the sandbox profiles & sign-in code, a sandbox-capable test host & an arm64 machine so the tests that cannot run today can run, including the network-access test (NCR-0011), & my time to build the script policy that is not built yet (ASP-0002). Each closes an open item in my own records.
 
 ## Claims used
 
