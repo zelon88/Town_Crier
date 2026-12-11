@@ -57,3 +57,4 @@ CAM-0001 prep pack. A fourth CAM-0003 draft.
 -Claims Register: CLM-0010 is now HEDGED. The README lists a Raspberry Pi Model B+ as the minimum hardware, & the Docker image's architectures are not shown. The Pi line is out of drafts A & C, the CAM-0003 text & the fund application.
 -AGENTS: how other assistants' pull requests are handled.
 -CAM-0001_POSTS.md: dates follow the Owner's local date.
+-Fund application: the project description takes the Owner's own wording where the records back it. Claims Register: CLM-0022 to CLM-0026 added, for the quality map, the dependency manifest, the error catalogue, the installer & the root install. *Fully audited supply chain*, *calibrated build tooling*, *all potential error messages* & *completely root-owned* are out.
