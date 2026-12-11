@@ -14,6 +14,7 @@ The only source of numbers & statements Town_Crier may use in public. If it is n
 | :--- | :--- |
 | `VERIFIED` | Read from a public source on the date shown. Anyone can re-check it. |
 | `SOURCED` | Stated by a product's own documentation. Not independently counted or tested. |
+| `STATED` | The Owner told us this about his own work, offer or contact details. We cannot check it. Quote it as his statement, & ask him again if it is older than 31 days. |
 | `HEDGED` | True only with the wording in the *Say it like this* column. |
 | `PENDING` | A security or privacy claim. Not used until Purple_Team clears it against its records. |
 | `CLEARED` | A security or privacy claim Purple_Team has cleared. Use the wording in its record, word for word. Check the record's status on the day you use it. |
@@ -55,6 +56,10 @@ A number older than 31 days is re-checked before it is used. Figures that move, 
 | CLM-0025 | HRConvert2's installer sets up its dependencies, storage, AppArmor profile, PHP & systemd units, & it has commands that repair permissions & configuration. | "An installer that sets up its dependencies, storage, AppArmor profile, PHP & systemd units, & commands that repair permissions & configuration" | HRConvert2 README, install section & the `convertCore.php` command list (`-fp`, `--config --repair`). Not tested by Town_Crier. | 2026-12-10 | `SOURCED` | n/a |
 | CLM-0026 | HRConvert2's README says to install it where only root can change it. | "Its README tells you to install it where only root can change it" | HRConvert2 README, install section. Say what the README tells you to do. Do not say the install is *secure* or *completely* anything. | 2026-12-10 | `HEDGED` | n/a |
 | CLM-0027 | HRConvert2's `.github/FUNDING.yml` points to GitHub Sponsors for zelon88. | "HRConvert2's funding file points to GitHub Sponsors" | HRConvert2 `.github/FUNDING.yml`, line `github: [zelon88]`, read 2026-12-11. The README lists no payment link, so do not say the repository lists payment links. Whether the Sponsors profile is live is not checked. | 2026-12-11 | `VERIFIED` | n/a |
+| CLM-0028 | HRConvert2's development is AI-assisted. Purple_Team's WI-002 names the Claude models qualified to write its code, & Purple_Team's quality records are public. | "Development is AI-assisted, under written procedures, & the quality records are public" | [Purple_Team WI-002](https://github.com/zelon88/Purple_Team/blob/main/WI/WI-002_QUALIFIED_MODELS.md), `EFFECTIVE`, & [AGENTS.md](https://github.com/zelon88/Purple_Team/blob/main/AGENTS.md). Say it wherever a community asks about AI, & wherever its rules ask for a disclosure. | 2026-12-11 | `VERIFIED` | n/a |
+| CLM-0029 | The Owner offers paid setup & support for HRConvert2: installing it on a server, & help when it breaks. | "I do setup & support" | The Owner, 2026-12-11, in the *Work with me* page. No price, client, customer count or response time. | 2026-12-11 | `STATED` | n/a |
+| CLM-0030 | The Owner is paid for this work by invoice, through Cash App or Venmo, at any amount. | "I send an invoice through Cash App or Venmo. Small jobs are fine." | The Owner, 2026-12-11. Both services ask a seller to use their business profile or account (Venmo's user agreement, Cash App's help centre); that is the Owner's to arrange. Never publish a handle, the EIN or any account number. | 2026-12-11 | `STATED` | n/a |
+| CLM-0031 | The Owner's address for work enquiries is zelon88@gmail.com. | "Email zelon88@gmail.com" | The Owner, 2026-12-11. | 2026-12-11 | `STATED` | n/a |
 
 ## Words we do not use
 
@@ -63,6 +68,8 @@ A number older than 31 days is re-checked before it is used. Figures that move, 
 *FERPA compliant*, *HIPAA compliant*, *GDPR compliant* & *certified*. Whether an organisation complies is its own decision, & its counsel's. We say what the software is & does, & never that it makes a school or a clinic compliant.
 
 *Funded by GitHub*, *selected for*, *accepted into* & *backed by* the GitHub Secure Open Source Fund, until GitHub has said so in writing & the Owner has approved the wording.
+
+The Owner's EIN, any tax or account number, & any payment handle. They never appear in a Town_Crier file or a draft.
 
 *Independently audited* & *audited by experts*. Purple_Team audits our own work. An outside review is a plan, not a fact.
 

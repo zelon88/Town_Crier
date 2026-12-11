@@ -73,3 +73,13 @@ The Owner approves the drafts as effective.
 -Claims Register (TC-REG-001) & audience research (TC-RES-001): EFFECTIVE, approved by the Owner on 2026-12-11. The register's note says approval clears no claim: each claim keeps its own status.
 -Charter: the document control rule covers the register & research. A campaign in DRAFT is waiting its turn, not unapproved.
 -README: Where We Are says so. The charter, AGENTS & the campaigns are unchanged. Campaigns stay DRAFT until the Owner activates one, & only two run at a time.
+
+--------------------
+COMMIT 12/11/2026
+CAM-0001 ACTIVE, with a *Work with me* page & three posts.
+
+-CAM-0001 is ACTIVE, on the Owner's approval of 2026-12-11. Reply address zelon88@gmail.com. Invoices through Cash App or Venmo. The Owner gives no list of providers, so posts lead & the one-to-one email is only for people he chooses. Time budget 8 hours, stop 2027-01-31, log started.
+-The two CAM-0001 files are reconciled: the campaign file is the plan & CAM-0001_POSTS.md is its post pack, as for CAM-0003. The email moved to the post pack. CLM-0003 left the claims list: no draft uses it.
+-CAM-0001_POSTS.md: the *Work with me* page written, where to post with what could & could not be read, Drafts A to C for r/sysadmin, r/msp & r/selfhosted, checks before each post & what to do between posts. r/opensource is out: its October 2026 rules bar AI-assisted projects.
+-Claims Register: a STATED status for what the Owner says about his own work. CLM-0028 AI-assisted development, CLM-0029 setup & support, CLM-0030 invoices through Cash App or Venmo, CLM-0031 the reply address. The EIN, tax & account numbers & payment handles are on the words we do not use.
+-CAMPAIGNS README, README & the checklist say so.

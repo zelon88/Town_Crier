@@ -18,7 +18,7 @@ Chosen from the [audience research](../RESEARCH/AUDIENCES.md). Three are for use
 
 | ID | Title | Audience | Hours | Stop | Status |
 | :--- | :--- | :--- | :-: | :-: | :--- |
-| [CAM-0001](CAM-0001_IT_PROVIDERS.md) | A converter you can install for a client | IT service providers & consultants | 8 | 2027-01-31 | DRAFT |
+| [CAM-0001](CAM-0001_IT_PROVIDERS.md) | A converter you can install for a client | IT service providers & consultants | 8 | 2027-01-31 | **ACTIVE** since 2026-12-11 |
 | [CAM-0002](CAM-0002_SCHOOLS.md) | A converter a school can run on its own server | School & district IT | 6 | 2027-03-31 | DRAFT |
 | [CAM-0003](CAM-0003_MAKERS.md) | Convert 3D models on your own machine | Engineers & makers | 6 | 2027-02-15 | **ACTIVE** since 2026-12-10 |
 | [CAM-0004](CAM-0004_WHERE_FILES_GO.md) | Where do your files go? | Privacy-minded people & small offices | 6 | 2027-03-15 | DRAFT |
@@ -26,7 +26,7 @@ Chosen from the [audience research](../RESEARCH/AUDIENCES.md). Three are for use
 
 ## Next
 
-1. **CAM-0003 is running.** CAM-0001 is next, once a reply has somewhere to land: a *Work with me* page, an email address & a way to invoice at small amounts.
-2. **CAM-0002 follows in January,** when school budgets are planned. It takes the place of whichever of the first two closes.
+1. **CAM-0003 & CAM-0001 are running.** CAM-0001's reply address, *Work with me* page & invoicing are settled. The Owner puts the page live on his profile README before the first post.
+2. **CAM-0002 follows in January,** when school budgets are planned. It takes the place of whichever of the two running campaigns closes first.
 3. **CAM-0004 & CAM-0005 are unblocked.** Purple_Team cleared CLM-0011 (CLR-0001) & CLM-0012 (CLR-0002) on 2026-12-10. Both campaigns use QC's wording word for word & say nothing about network isolation. Hold the sandbox paragraph until NCR-0018 closes, & open the `CLR-` records before each post.
 4. **Run two at a time.** Close one before opening the next.
