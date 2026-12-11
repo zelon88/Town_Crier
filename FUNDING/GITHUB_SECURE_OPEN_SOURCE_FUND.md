@@ -32,7 +32,7 @@ The dropdowns & one-line answers, in the order the form asks them. The long answ
 | Repository URL | https://github.com/zelon88/HRConvert2 |
 | License | GNU GPLv3. Other terms are negotiable on request. |
 | Core team size | One maintainer, me. GitHub lists six contributors. Development & quality control are AI-assisted under written procedures that I approve. |
-| Your role | Owner & sole maintainer. Lead developer of HonestRepair Software, Massachusetts, USA. |
+| Your role | I am the owner & sole maintainer of HRConvert2, & the lead developer of HonestRepair Software. I decide what ships: I approve releases & dependency approvals myself. Development & quality control are AI-assisted under written procedures that I approve. The Purple Team, which is separate from the builders, inspects releases & can hold them. |
 | Other maintainers or contributors joining | None |
 | Working full-time on the project | No |
 | Security lead or committee | Yes. The Purple Team is a standing function, separate from the builders, that audits every release & can hold one. It is one human & AI roles under written procedures. |
