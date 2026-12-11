@@ -58,3 +58,5 @@ CAM-0001 prep pack. A fourth CAM-0003 draft.
 -AGENTS: how other assistants' pull requests are handled.
 -CAM-0001_POSTS.md: dates follow the Owner's local date.
 -Fund application: the project description takes the Owner's own wording where the records back it. Claims Register: CLM-0022 to CLM-0026 added, for the quality map, the dependency manifest, the error catalogue, the installer & the root install. *Fully audited supply chain*, *calibrated build tooling*, *all potential error messages* & *completely root-owned* are out.
+-Fund application: a section on the area of security the Owner most wants to explore: untrusted files, then script policy. It makes no new claim.
+

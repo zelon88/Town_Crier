@@ -82,6 +82,14 @@ The written procedures, nonconformance records & test tools live in a public rep
 
 Better security here also protects the people who run it, & everything else on their servers.
 
+## Area of security I most want to explore
+
+Handling untrusted files. HRConvert2 takes files from strangers & hands them to converters, & eight of its ten published advisories involved untrusted input: missing or bypassed sanitization, archive & symlink handling, an uploaded SVG, & a server-side request forgery through a converter.
+
+I want to learn to test a sandbox from the attacker's side: what a converter can still reach, including the network, & what a hostile archive or document can do before the sandbox begins. My own records show the gap. The test for network access from inside the sandbox stays open as NCR-0011 until it passes on a sandboxed host.
+
+Second, I want to learn how to build a script policy that holds up. The nonce-based policy (ASP-0002) is the one control against script injection that I have not built yet.
+
 ## Funding strategy & a plan for the $10,000
 
 **Existing sponsorship or funding strategy.** None yet. I have no recurring sponsors & no grants. The repositories list direct payment links, & I am setting up a GitHub Sponsors profile. Paid setup & support, & special licensing for companies that cannot use the GPL, are available on request.
