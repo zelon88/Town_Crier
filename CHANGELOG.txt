@@ -62,3 +62,4 @@ CAM-0001 prep pack. A fourth CAM-0003 draft.
 -Fund application: the positive ecosystem impact answer is rewritten as an opinion on trust. It adds CLM-0017, the FBI Denver warning, as a source. It drops *shows how untrusted file conversion can be sandboxed*, which has no clearance.
 -Fund application: the itemized funding table is out, at the Owner's direction. The plan names two priorities, the AI tooling & the Owner's time. Hardware & home internet are out. The public copy has no amounts. The Owner's own figures stay in the private copy.
 -Fund application: the answer to *Your role* is fuller.
+-Fund application: the answer on how funding helps security outcomes now names what the Owner's time goes to. The public copy says only that the project has no operating revenue.
