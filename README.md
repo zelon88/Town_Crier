@@ -65,7 +65,7 @@ The team that builds is never the team that verifies, and the team that tells is
 
 - The charter has been **in force** since 2026-12-10, when the Owner approved it.
 - No campaign has run yet. The [audience research](RESEARCH/AUDIENCES.md) is done & five campaigns are drafted: three for users & organisations, one for security people & one for developers. [CAM-0003](CAMPAIGNS/CAM-0003_MAKERS.md) is `ACTIVE`; two run at a time. Purple_Team has cleared the sandbox & no-tracking claims for HRConvert2 (CLR-0001, CLR-0002).
-- The [GitHub Secure Open Source Fund](FUNDING/GITHUB_SECURE_OPEN_SOURCE_FUND.md) application is drafted & waits on the Owner.
+- The [GitHub Secure Open Source Fund](FUNDING/GITHUB_SECURE_OPEN_SOURCE_FUND.md) application was submitted by the Owner on 2026-12-11. It waits on a reply from GitHub.
 
 ---
 

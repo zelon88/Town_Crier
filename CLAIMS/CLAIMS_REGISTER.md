@@ -60,6 +60,8 @@ A number older than 31 days is re-checked before it is used. Figures that move, 
 
 *FERPA compliant*, *HIPAA compliant*, *GDPR compliant* & *certified*. Whether an organisation complies is its own decision, & its counsel's. We say what the software is & does, & never that it makes a school or a clinic compliant.
 
+*Funded by GitHub*, *selected for*, *accepted into* & *backed by* the GitHub Secure Open Source Fund, until GitHub has said so in writing & the Owner has approved the wording.
+
 *Independently audited* & *audited by experts*. Purple_Team audits our own work. An outside review is a plan, not a fact.
 
 ## Clearances lapse

@@ -1,11 +1,14 @@
 # GitHub Secure Open Source Fund application
 
 **ID:** FND-0001
-**Status:** DRAFT
+**Status:** SUBMITTED
 **Owner:** Justin Grimes
 **Drafted:** 2026-12-10
+**Submitted:** 2026-12-11, by the Owner, on the form's own page
 
-Draft answers for HRConvert2 on the general application form, written in the Owner's voice & ready to paste, field by field. Nothing here has been submitted.
+Draft answers for HRConvert2 on the general application form, written in the Owner's voice & ready to paste, field by field. The Owner submitted the application on 2026-12-11. This public copy leaves out his personal answers & his figures, & the form's own wording may differ in small ways.
+
+**While it is pending,** no copy says the project has been funded, selected or accepted. *Applied* is the most we say, & only when the Owner says so.
 
 ## Before you submit
 

@@ -11,7 +11,7 @@ Eighteen small jobs that raise funding odds & visibility, ordered by effort. Non
 - [ ] Apply for GitHub Sponsors at github.com/sponsors/zelon88. Pick three or four tiers & make one aimed at companies. Personal-account sponsors pay no fee.
 - [ ] Replace the email link in the profile README's *Support the work* section with the Sponsors link. The README already has a note marking the spot.
 - [ ] Give every product repository a `FUNDING.yml`, or create one `zelon88/.github` repository with the defaults, so each repository shows a Sponsor button.
-- [ ] Submit the [Secure Open Source Fund application](../FUNDING/GITHUB_SECURE_OPEN_SOURCE_FUND.md) once the eight items at the top of that document are settled.
+- [x] Submit the [Secure Open Source Fund application](../FUNDING/GITHUB_SECURE_OPEN_SOURCE_FUND.md) once the eight items at the top of that document are settled.
 - [ ] Set HRConvert2's repository topics: `self-hosted`, `file-converter`, `docker`, `php`, `sandbox`, `privacy`. Pin HRConvert2, ScanCore & Purple_Team on the profile.
 
 ## This week, one to three hours each
