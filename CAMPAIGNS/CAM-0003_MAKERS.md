@@ -1,11 +1,13 @@
-# CAM-0003 Convert a 3D model without uploading it
+# CAM-0003 Convert 3D models on your own machine
 
 **ID:** CAM-0003
-**Title:** Convert a 3D model without uploading it
-**Status:** DRAFT
+**Title:** Convert 3D models on your own machine
+**Status:** ACTIVE
 **Owner:** Justin Grimes
-**Audience:** Engineers, makers & 3D printing hobbyists who convert STL, OBJ, 3MF & DXF files
-**Time budget:** 6 hours, & the stop date 2027-02-15
+**Audience:** Engineers, makers & 3D printing hobbyists who convert STL, OBJ & 3MF files
+**Started:** 2026-12-10, on the Owner's approval of the pull request that activates it
+**Time budget:** 6 hours of the Owner's own time, & the stop date 2027-02-15
+**Hours used:** 0 of 6
 
 ## Goal
 
@@ -17,21 +19,18 @@ Engineers & makers are the clearest case of individuals who fund their own tools
 
 ## What it says
 
-HRConvert2 converts 3D models & CAD drawings on your own machine. It runs on a Raspberry Pi or a Docker host, & it is free software.
+HRConvert2 converts 3D models on your own machine: STL, OBJ, FBX, glTF & more in, & those plus 3MF & DXF out. It runs on a Raspberry Pi or a Docker host, & it is free software.
 
-**Draft post, written & posted by the Owner as himself:**
-
-> HRConvert2 is a free, open-source file converter you run on your own machine. It converts 3D models & CAD drawings, including STL, OBJ, 3MF & DXF, among 530+ formats. It installs from a Docker image or directly on Debian or Ubuntu, & it runs on a Raspberry Pi. GPL-3.0, 1,406 stars on GitHub.
->
-> If it fails on a model, open an issue with the format & I will look at it.
+The drafts, where to post them & the checks before each post are in the [post pack](CAM-0003_POSTS.md). Each venue gets its own text.
 
 **Claims used:** CLM-0001, CLM-0004, CLM-0008, CLM-0010, CLM-0015, CLM-0016.
 
 ## Where & how
 
-- **The Owner posts it himself,** as a maintainer sharing his own project, in up to 3 maker or CAD communities. For each, the Owner reads the community's rules first & posts only where self-promotion is allowed. He answers every reply in his own words.
+- **The Owner posts it himself,** as a maintainer sharing his own project, in up to 3 maker or CAD communities. For each, he reads the community's rules on its own page first & posts only where a maintainer may share his own project. He answers every reply in his own words.
+- **One post a week at most,** so the replies get the attention. Town_Crier does not post & does not reply.
+- **Show HN is not used here.** It is a one-shot & its audience is developers, so it is kept for CAM-0005.
 - One screen recording of a single conversion, 60 seconds or less, if the Owner wants one. It uses a sample file the Owner made himself.
-- A different post for each community, never the same text twice.
 
 ## The ask
 
@@ -39,9 +38,13 @@ Convert one model you actually need, & if it fails, tell us the format.
 
 ## How we will know
 
+All of it is GitHub's own numbers or the Owner's own count. No tracking links.
+
 - Issues opened, counted by format.
-- Stars & forks before & after, & Docker Hub pulls, read from GitHub & Docker Hub.
+- Stars & forks before & after each post.
+- GitHub *Insights*, then *Traffic*, then *Referring sites*, screenshotted the day after each post. GitHub keeps only 14 days.
 - Sponsors, counted by the Owner.
+- Docker Hub shows a rounded *50K+* & cannot show a small change, so it is not used here.
 
 *Target, a guess:* 5 new issues or stars from each post, & 1 new sponsor across the campaign.
 
@@ -49,7 +52,13 @@ Convert one model you actually need, & if it fails, tell us the format.
 
 **Marketing manager:** The ask is a bug report, not a donation. The sponsor link stays in the footer where it already is. Do not say *thousands of users* or any count of people; stars are stars. Do not give a speed or an accuracy figure: none is in the register. *I will look at it* is a promise only the Owner can make, so he decides whether to keep that line.
 
-**Owner:** pending.
+**Marketing manager, 2026-12-10:** My first draft said HRConvert2 converts 3MF & DXF. The README's table lists them as formats it writes, not reads. CLM-0015 & the posts now say *in* & *out*. Say nothing about how 3D files are read or checked, & nothing about the libraries behind them or any report or patch sent to another project. Those are embargoed until the other project publishes.
+
+**Owner:** the Owner approved the campaign on 2026-12-10 & asked for care with upstream patches. Both are applied.
+
+## Log
+
+- 2026-12-10: Activated. Post pack drafted. Owner's hours: 0 of 6.
 
 ## Result
 
