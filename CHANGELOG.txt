@@ -97,3 +97,10 @@ COMMIT 12/18/2026
 Governance file noted.
 
 -Checklist: HRConvert2's governance file is in its pull request #186 as .github/GOVERNANCE.md, waiting on the smoke test. Read on 2026-12-18: it names no other project, & it lists its own gaps. The README does not link it yet.
+
+--------------------
+COMMIT 12/18/2026
+The Owner's README stands as the Work with me page.
+
+-CAM-0001 & its post pack: the Hire Me section of the Owner's profile README is the page, as he decided on 2026-12-18. The longer page stays as an option. Draft B ends with: To hire me: github.com/zelon88.
+-Pushback recorded in CAM-0001: the profile README carries wording the Purple_Team records bar or have not cleared. Town_Crier does not edit it. The Owner decides. Checklist updated.
