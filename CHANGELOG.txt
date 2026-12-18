@@ -83,3 +83,11 @@ CAM-0001 ACTIVE, with a *Work with me* page & three posts.
 -CAM-0001_POSTS.md: the *Work with me* page written, where to post with what could & could not be read, Drafts A to C for r/sysadmin, r/msp & r/selfhosted, checks before each post & what to do between posts. r/opensource is out: its October 2026 rules bar AI-assisted projects.
 -Claims Register: a STATED status for what the Owner says about his own work. CLM-0028 AI-assisted development, CLM-0029 setup & support, CLM-0030 invoices through Cash App or Venmo, CLM-0031 the reply address. The EIN, tax & account numbers & payment handles are on the words we do not use.
 -CAMPAIGNS README, README & the checklist say so.
+
+--------------------
+COMMIT 12/18/2026
+Status check: numbers & holds re-read.
+
+-PR #5 was merged on 2026-12-10 with only its first two commits. The later commits stayed on the branch, so main still showed the register & campaigns as DRAFT. This branch carries them, with main merged in, for a new pull request.
+-CLM-0001 to CLM-0003 re-read: 1,407 stars, 82 forks, 25 releases, the latest v4.4.7 on 2026-12-18. CLM-0010 & CLM-0015 re-checked against the README: unchanged.
+-CAM-0003 posts say 1,407 stars. The hold checks in CAM-0001 & CAM-0003 name HOLD-0001 to HOLD-0004, all released, none open. HOLD-0004 was on HRConvert2 v4.4.6.

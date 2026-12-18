@@ -98,7 +98,7 @@ The Owner gives Town_Crier no list & Town_Crier keeps none. If he wants to write
 2. **Read the community's rules** on its own page, today. If they do not allow a maintainer to share his own project, skip it. Where they send projects to a weekly thread, use only that thread.
 3. **Install it on a test box & convert a file yourself,** the day you post. Post only what you have seen work.
 4. **Re-check the numbers** against the [register](../CLAIMS/CLAIMS_REGISTER.md): CLM-0004, CLM-0005, CLM-0008, CLM-0016, CLM-0017 & CLM-0028. CLM-0017's page should still be up.
-5. **Check Purple_Team's `RECORDS/HOLDS`.** On 2026-12-11 HOLD-0001, HOLD-0002 & HOLD-0003 were all released, & none was about HRConvert2.
+5. **Check Purple_Team's `RECORDS/HOLDS`.** On 2026-12-18 HOLD-0001 to HOLD-0004 were all released & none was open. HOLD-0004 was on HRConvert2 v4.4.6; the other three are on other products.
 6. **No `CLEARED` claim is used,** so the clearances that lapse on 1 January do not touch this campaign.
 7. **Disclose first,** post as yourself, link plainly: no parameters & no short link.
 8. **One post a week at most,** & never the same text in two communities on the same day. Answer every reply yourself.
