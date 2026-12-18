@@ -1,9 +1,10 @@
 # Audience research: who is likely to fund HonestRepair
 
 **ID:** TC-RES-001
-**Status:** DRAFT
+**Status:** EFFECTIVE
 **Owner:** Justin Grimes
 **Researched:** 2026-12-10
+**Approved:** 2026-12-11, by the Owner
 
 Who is most likely to give money to, or pay for, a one-maintainer self-hosted file converter, & how to reach them. Internal research. Nothing here is public copy; public copy uses only the [Claims Register](../CLAIMS/CLAIMS_REGISTER.md). Every link below was opened & read on the day of research. Where a source is old, weak or a vendor's own, it says so.
 

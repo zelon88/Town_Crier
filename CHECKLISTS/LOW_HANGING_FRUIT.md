@@ -11,7 +11,7 @@ Eighteen small jobs that raise funding odds & visibility, ordered by effort. Non
 - [ ] Apply for GitHub Sponsors at github.com/sponsors/zelon88. Pick three or four tiers & make one aimed at companies. Personal-account sponsors pay no fee.
 - [ ] Replace the email link in the profile README's *Support the work* section with the Sponsors link. The README already has a note marking the spot.
 - [ ] Give every product repository a `FUNDING.yml`, or create one `zelon88/.github` repository with the defaults, so each repository shows a Sponsor button.
-- [ ] Submit the [Secure Open Source Fund application](../FUNDING/GITHUB_SECURE_OPEN_SOURCE_FUND.md) once the eight items at the top of that document are settled.
+- [x] Submit the [Secure Open Source Fund application](../FUNDING/GITHUB_SECURE_OPEN_SOURCE_FUND.md) once the eight items at the top of that document are settled.
 - [ ] Set HRConvert2's repository topics: `self-hosted`, `file-converter`, `docker`, `php`, `sandbox`, `privacy`. Pin HRConvert2, ScanCore & Purple_Team on the profile.
 
 ## This week, one to three hours each
@@ -21,7 +21,7 @@ Eighteen small jobs that raise funding odds & visibility, ordered by effort. Non
 - [ ] Open Discussions on HRConvert2 only, with *Show your setup* & *Q&A* boards. Pin a post asking who is using it. Leave the other repositories for later, because moderating each one costs time.
 - [ ] Label five issues `good first issue`. Start with translations: 26 language packs are a gentle way in for a new contributor.
 - [ ] Write `GOVERNANCE.md` in HRConvert2: the Owner, Orchestrator & Purple Team roles, how releases are approved, how security reports are handled. Link the Quality Manual. The fund requires it.
-- [ ] Write a short *Work with me* page: setup & hardening, support & special licensing, with an email link. This is the page a company reads.
+- [ ] Paste the *Work with me* page into the profile README, `zelon88/zelon88`. It is written, in the [CAM-0001 post pack](../CAMPAIGNS/CAM-0001_POSTS.md). Put it live before the first CAM-0001 post.
 - [ ] Polish the Docker Hub overview: what it is, the run command, a screenshot, & links to Sponsors & the security policy.
 
 ## This month

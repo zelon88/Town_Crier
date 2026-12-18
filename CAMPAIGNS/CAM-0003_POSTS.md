@@ -13,7 +13,7 @@ The Owner, in this order:
 
 1. **Read the community's rules on its own page, today.** If they do not let a maintainer share his own project, skip it. I could not read most of them (see *Where*).
 2. **Re-check the numbers.** Stars today against the text below. If they moved, change the text & the [register](../CLAIMS/CLAIMS_REGISTER.md) row CLM-0001.
-3. **Check Purple_Team's `RECORDS/HOLDS`.** On 2026-12-10 no hold was open on HRConvert2. HOLD-0001 & HOLD-0002 are on HRProprietary & were released.
+3. **Check Purple_Team's `RECORDS/HOLDS`.** On 2026-12-18 HOLD-0001 to HOLD-0004 were all released & none was open. HOLD-0004 was on HRConvert2 v4.4.6; HOLD-0001 & HOLD-0002 are on HRProprietary & HOLD-0003 on HRCloud3.
 4. **Run one conversion yourself on the current release,** such as an STL into a 3MF, with a sample you made. Say only what you saw.
 5. **Post as yourself.** Say you are the maintainer. Use the plain GitHub link: no short links, no parameters.
 6. **Answer every reply yourself.**
@@ -38,7 +38,7 @@ Pick up to three. I did not confirm any of these as open to a maintainer's own p
 
 > I'm the maintainer of HRConvert2, a GPL-3.0 file converter you run on your own machine. For 3D models it reads STL, OBJ, FBX, glTF & more, & writes those plus 3MF & DXF. That is one corner of the 530+ formats it handles. It installs from a Docker image or directly on Debian or Ubuntu.
 >
-> https://github.com/zelon88/HRConvert2 (1,405 stars on GitHub)
+> https://github.com/zelon88/HRConvert2 (1,407 stars on GitHub)
 >
 > If you try it on a model you need & it fails, tell me the format. [Owner decides whether to add: I will look at it.]
 
@@ -70,7 +70,7 @@ Pick up to three. I did not confirm any of these as open to a maintainer's own p
 
 > I maintain HRConvert2, a GPL-3.0 file converter you run yourself. Its README lists a Raspberry Pi Model B+ as the minimum hardware. [Owner adds what he saw on his own Pi.] It handles 530+ formats. For 3D models it reads STL, OBJ, FBX, glTF & more, & writes those plus 3MF & DXF. You can run it from a Docker image or install it directly on Debian or Ubuntu.
 >
-> https://github.com/zelon88/HRConvert2 (1,405 stars on GitHub)
+> https://github.com/zelon88/HRConvert2 (1,407 stars on GitHub)
 >
 > If you try it on a Pi, tell me which model & how it went.
 

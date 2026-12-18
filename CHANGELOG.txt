@@ -57,3 +57,37 @@ CAM-0001 prep pack. A fourth CAM-0003 draft.
 -Claims Register: CLM-0010 is now HEDGED. The README lists a Raspberry Pi Model B+ as the minimum hardware, & the Docker image's architectures are not shown. The Pi line is out of drafts A & C, the CAM-0003 text & the fund application.
 -AGENTS: how other assistants' pull requests are handled.
 -CAM-0001_POSTS.md: dates follow the Owner's local date.
+-Fund application: the project description takes the Owner's own wording where the records back it. Claims Register: CLM-0022 to CLM-0026 added, for the quality map, the dependency manifest, the error catalogue, the installer & the root install. *Fully audited supply chain*, *calibrated build tooling*, *all potential error messages* & *completely root-owned* are out.
+-Fund application: a section on the area of security the Owner most wants to explore: untrusted files, then script policy. It makes no new claim.
+-Fund application: the positive ecosystem impact answer is rewritten as an opinion on trust. It adds CLM-0017, the FBI Denver warning, as a source. It drops *shows how untrusted file conversion can be sandboxed*, which has no clearance.
+-Fund application: the itemized funding table is out, at the Owner's direction. The plan names two priorities, the AI tooling & the Owner's time. Hardware & home internet are out. The public copy has no amounts. The Owner's own figures stay in the private copy.
+-Fund application: the answer to *Your role* is fuller.
+-Fund application: the answer on how funding helps security outcomes now names what the Owner's time goes to. The public copy says only that the project has no operating revenue.
+-Fund application: *existing sponsorship or funding strategy* & *how funding will help security outcomes* are now two separate answers. The first no longer says the repositories list direct payment links: the README lists none, & the funding file points to GitHub Sponsors only. Claims Register: CLM-0027 added.
+-FND-0001 is SUBMITTED, 2026-12-11, by the Owner. The README, the funding index & the checklist say so. The Claims Register's list of words we do not use gains *funded by*, *selected for* & *accepted into*, until GitHub says so in writing.
+
+--------------------
+COMMIT 12/11/2026
+The Owner approves the drafts as effective.
+
+-Claims Register (TC-REG-001) & audience research (TC-RES-001): EFFECTIVE, approved by the Owner on 2026-12-11. The register's note says approval clears no claim: each claim keeps its own status.
+-Charter: the document control rule covers the register & research. A campaign in DRAFT is waiting its turn, not unapproved.
+-README: Where We Are says so. The charter, AGENTS & the campaigns are unchanged. Campaigns stay DRAFT until the Owner activates one, & only two run at a time.
+
+--------------------
+COMMIT 12/11/2026
+CAM-0001 ACTIVE, with a *Work with me* page & three posts.
+
+-CAM-0001 is ACTIVE, on the Owner's approval of 2026-12-11. Reply address zelon88@gmail.com. Invoices through Cash App or Venmo. The Owner gives no list of providers, so posts lead & the one-to-one email is only for people he chooses. Time budget 8 hours, stop 2027-01-31, log started.
+-The two CAM-0001 files are reconciled: the campaign file is the plan & CAM-0001_POSTS.md is its post pack, as for CAM-0003. The email moved to the post pack. CLM-0003 left the claims list: no draft uses it.
+-CAM-0001_POSTS.md: the *Work with me* page written, where to post with what could & could not be read, Drafts A to C for r/sysadmin, r/msp & r/selfhosted, checks before each post & what to do between posts. r/opensource is out: its October 2026 rules bar AI-assisted projects.
+-Claims Register: a STATED status for what the Owner says about his own work. CLM-0028 AI-assisted development, CLM-0029 setup & support, CLM-0030 invoices through Cash App or Venmo, CLM-0031 the reply address. The EIN, tax & account numbers & payment handles are on the words we do not use.
+-CAMPAIGNS README, README & the checklist say so.
+
+--------------------
+COMMIT 12/18/2026
+Status check: numbers & holds re-read.
+
+-PR #5 was merged on 2026-12-10 with only its first two commits. The later commits stayed on the branch, so main still showed the register & campaigns as DRAFT. This branch carries them, with main merged in, for a new pull request.
+-CLM-0001 to CLM-0003 re-read: 1,407 stars, 82 forks, 25 releases, the latest v4.4.7 on 2026-12-18. CLM-0010 & CLM-0015 re-checked against the README: unchanged.
+-CAM-0003 posts say 1,407 stars. The hold checks in CAM-0001 & CAM-0003 name HOLD-0001 to HOLD-0004, all released, none open. HOLD-0004 was on HRConvert2 v4.4.6.
