@@ -20,7 +20,7 @@ Eighteen small jobs that raise funding odds & visibility, ordered by effort. Non
 - [ ] Add issue templates to HRConvert2: bug report, feature request & *I am using this*.
 - [ ] Open Discussions on HRConvert2 only, with *Show your setup* & *Q&A* boards. Pin a post asking who is using it. Leave the other repositories for later, because moderating each one costs time.
 - [ ] Label five issues `good first issue`. Start with translations: 26 language packs are a gentle way in for a new contributor.
-- [ ] Write `GOVERNANCE.md` in HRConvert2: the Owner, Orchestrator & Purple Team roles, how releases are approved, how security reports are handled. Link the Quality Manual. The fund requires it.
+- [ ] `GOVERNANCE.md` is written, as `.github/GOVERNANCE.md` in HRConvert2 pull request #186, & waits for the smoke test. Link it from the README once it merges. It was asked for as: the Owner, Orchestrator & Purple Team roles, how releases are approved, how security reports are handled. Link the Quality Manual. The fund requires it.
 - [ ] Paste the *Work with me* page into the profile README, `zelon88/zelon88`. It is written, in the [CAM-0001 post pack](../CAMPAIGNS/CAM-0001_POSTS.md). Put it live before the first CAM-0001 post.
 - [ ] Polish the Docker Hub overview: what it is, the run command, a screenshot, & links to Sponsors & the security policy.
 
