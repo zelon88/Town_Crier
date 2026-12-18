@@ -33,6 +33,8 @@ Out of scope: product code, product documentation that is part of a release, & P
 
 The team that builds is never the team that verifies, & the team that tells is neither.
 
+**Governance.** HRConvert2's [GOVERNANCE.md](https://github.com/zelon88/HRConvert2/blob/HEAD/.github/GOVERNANCE.md), in force since 2026-12-18, names Town_Crier as a role & says the same about it as this charter: it speaks about HonestRepair in public, & states a security or privacy claim only in the words a Purple_Team clearance record gives, word for word. Town_Crier works under both. If they ever differ, stop & ask the Owner.
+
 ### Interfaces
 
 Work flows one way: builders, then verifiers, then tellers. Town_Crier has three channels & no others.

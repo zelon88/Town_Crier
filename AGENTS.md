@@ -11,6 +11,7 @@ Town_Crier writes about the products. It never writes product code, never edits 
 1. [`CHARTER.md`](CHARTER.md): roles, authority & the five rules. Section 4, *Authority*, lists what you may never decide.
 2. [`CLAIMS/CLAIMS_REGISTER.md`](CLAIMS/CLAIMS_REGISTER.md): the only source of numbers & statements you may use in public.
 3. Purple_Team's `QUALITY_MANUAL.md`, for how security claims are cleared & how embargoes work.
+4. HRConvert2's [`GOVERNANCE.md`](https://github.com/zelon88/HRConvert2/blob/HEAD/.github/GOVERNANCE.md): who decides what, & how releases, holds & security reports are handled. It names Town_Crier as a role. If it & the charter differ, halt & ask.
 
 ## 3. Know your role
 

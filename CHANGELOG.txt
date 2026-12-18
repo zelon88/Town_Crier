@@ -91,3 +91,24 @@ Status check: numbers & holds re-read.
 -PR #5 was merged on 2026-12-10 with only its first two commits. The later commits stayed on the branch, so main still showed the register & campaigns as DRAFT. This branch carries them, with main merged in, for a new pull request.
 -CLM-0001 to CLM-0003 re-read: 1,407 stars, 82 forks, 25 releases, the latest v4.4.7 on 2026-12-18. CLM-0010 & CLM-0015 re-checked against the README: unchanged.
 -CAM-0003 posts say 1,407 stars. The hold checks in CAM-0001 & CAM-0003 name HOLD-0001 to HOLD-0004, all released, none open. HOLD-0004 was on HRConvert2 v4.4.6.
+
+--------------------
+COMMIT 12/18/2026
+Governance file noted.
+
+-Checklist: HRConvert2's governance file is in its pull request #186 as .github/GOVERNANCE.md, waiting on the smoke test. Read on 2026-12-18: it names no other project, & it lists its own gaps. The README does not link it yet.
+
+--------------------
+COMMIT 12/18/2026
+The Owner's README stands as the Work with me page.
+
+-CAM-0001 & its post pack: the Hire Me section of the Owner's profile README is the page, as he decided on 2026-12-18. The longer page stays as an option. Draft B ends with: To hire me: github.com/zelon88.
+-Pushback recorded in CAM-0001: the profile README carries wording the Purple_Team records bar or have not cleared. Town_Crier does not edit it. The Owner decides. Checklist updated.
+
+--------------------
+COMMIT 12/18/2026
+Town_Crier adopts HRConvert2's governance file.
+
+-HRConvert2's .github/GOVERNANCE.md was merged on 2026-12-18. It names Town_Crier as a role & says the same about it as the charter. The charter (section 3), AGENTS.md (section 2, item 4), the README & the fund application's note point to it. If it & the charter differ, Town_Crier halts & asks the Owner.
+-Checklist: the governance item is done. Two new items, for others: name Town_Crier in the Quality Manual (QC & the Owner) & link the file from HRConvert2's README (the product chat).
+-The Owner's profile README was edited on the Owner's instruction: the four lines flagged in CAM-0001 now use cleared or plain wording. The Owner's first Reddit posts were mostly removed, so the README & the post pack say Reddit is optional.

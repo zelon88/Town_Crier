@@ -27,7 +27,7 @@ The *Work with me* page, the drafts, where to post them & the checks before each
 
 ## Where & how
 
-- **The page first.** The *Work with me* page goes on the Owner's profile README before the first post. It carries the reply address & says invoices go through Cash App or Venmo.
+- **The page is the profile README.** The Owner's *Hire Me* section stands as the *Work with me* page (decided 2026-12-18). It carries his address. The longer page in the post pack is optional.
 - **The Owner posts it himself,** as a maintainer sharing his own project, in up to 3 provider or sysadmin communities. For each, he reads the community's rules on its own page first & posts only where a maintainer may share his own project. Where the rules send projects to a weekly thread, he uses that thread. He answers every reply in his own words.
 - **One post a week at most,** & never the same text in two communities on the same day. Town_Crier does not post & does not reply.
 - **Between posts,** he answers questions about converting files & self-hosting, says he is the maintainer, & links the project only when it answers the question.
@@ -59,7 +59,9 @@ All of it is GitHub's own numbers, the community's own numbers on the Owner's po
 - Cash App & Venmo both ask a seller to use their business account or profile, & a personal account used for paid work breaks their terms. That is the Owner's to arrange.
 - Some of these communities ask whether a project used AI. The posts say so plainly, & so should every reply.
 
-**Owner:** the Owner approved the campaign on 2026-12-11. He gave zelon88@gmail.com as the reply address, & Cash App or Venmo for invoices. He will not give a list of providers, so the posts lead & the one-to-one email is kept only for people he chooses to write to. All applied.
+**Marketing manager, 2026-12-18:** The posts send readers to the profile README, & it carries wording the Purple_Team records bar or have not cleared: *No third party connections*, *Nothing ever leaves it*, *every converter locked in a sandbox*, *runs on a Raspberry Pi*, *security-first* & *anything that reads your users' files runs in a sandbox*. Town_Crier does not edit it. Replacement lines built only from cleared or hedged wording were given to the Owner. The *Hire Me* section itself is fine.
+
+**Owner:** the Owner approved the campaign on 2026-12-11. He gave zelon88@gmail.com as the reply address, & Cash App or Venmo for invoices. He will not give a list of providers, so the posts lead & the one-to-one email is kept only for people he chooses to write to. All applied. The README lines flagged on 2026-12-18 are waiting on the Owner's decision.
 
 ## Log
 

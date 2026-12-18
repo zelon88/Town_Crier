@@ -64,8 +64,9 @@ The team that builds is never the team that verifies, and the team that tells is
 ## 📍 Where We Are
 
 - The charter has been **in force** since 2026-12-10, when the Owner approved it. The [Claims Register](CLAIMS/CLAIMS_REGISTER.md) & the audience research followed on 2026-12-11.
-- No campaign has posted yet. The [audience research](RESEARCH/AUDIENCES.md) is done & five campaigns are drafted: three for users & organisations, one for security people & one for developers. [CAM-0003](CAMPAIGNS/CAM-0003_MAKERS.md) & [CAM-0001](CAMPAIGNS/CAM-0001_IT_PROVIDERS.md) are `ACTIVE`; two run at a time. Purple_Team has cleared the sandbox & no-tracking claims for HRConvert2 (CLR-0001, CLR-0002).
+- The Owner has made the first Reddit posts, & most were removed (we have not yet seen the reasons), so Reddit is now optional. The [audience research](RESEARCH/AUDIENCES.md) is done & five campaigns are drafted: three for users & organisations, one for security people & one for developers. [CAM-0003](CAMPAIGNS/CAM-0003_MAKERS.md) & [CAM-0001](CAMPAIGNS/CAM-0001_IT_PROVIDERS.md) are `ACTIVE`; two run at a time. Purple_Team has cleared the sandbox & no-tracking claims for HRConvert2 (CLR-0001, CLR-0002).
 - The [GitHub Secure Open Source Fund](FUNDING/GITHUB_SECURE_OPEN_SOURCE_FUND.md) application was submitted by the Owner on 2026-12-11. It waits on a reply from GitHub.
+- HRConvert2's [GOVERNANCE.md](https://github.com/zelon88/HRConvert2/blob/HEAD/.github/GOVERNANCE.md) was merged on 2026-12-18. Town_Crier has adopted it: the [charter](CHARTER.md) & [AGENTS.md](AGENTS.md) point to it.
 
 ---
 

@@ -19,7 +19,7 @@ The campaign file is the plan. This is its post pack, the same split as [CAM-000
 
 ## The *Work with me* page
 
-**Where:** the profile README, `zelon88/zelon88`, which shows at [github.com/zelon88](https://github.com/zelon88). It is the Owner's own repository, not a product repository, so Town_Crier does not edit it: he pastes this in himself. A plain link to it needs no parameters. **Put it live before the first post.**
+**Where:** the profile README, `zelon88/zelon88`, which shows at [github.com/zelon88](https://github.com/zelon88). It is the Owner's own repository, not a product repository, so Town_Crier does not edit it. **Decided 2026-12-18:** the Owner is happy with the *Hire Me* section already in that README, & it stands as the page. It carries his address. The page below is optional: use it only if he ever wants a page that says setup, support & invoicing in so many words. Its claims are CLM-0029 to CLM-0031. A plain link to the profile needs no parameters.
 
 > ## Work with me
 >
@@ -36,7 +36,7 @@ The campaign file is the plan. This is its post pack, the same split as [CAM-000
 
 ## Where to post
 
-All three candidates send a project post to a weekly thread, as far as I can read. I could not open Reddit, so most of this comes from mirrors & search snippets, & the Owner reads each community's own rules page first. If they do not allow it, skip it.
+**2026-12-18:** the Owner's first Reddit posts were mostly removed, so Reddit is optional. All three candidates send a project post to a weekly thread, as far as I can read. I could not open Reddit, so most of this comes from mirrors & search snippets, & the Owner reads each community's own rules page first. If they do not allow it, skip it.
 
 | Where | What I could read | Still to check | Use |
 | :--- | :--- | :--- | :--- |
@@ -62,7 +62,7 @@ All three candidates send a project post to a weekly thread, as far as I can rea
 >
 > https://github.com/zelon88/HRConvert2
 >
-> If you try it on a test server, I'd like to hear what you find. About setup & support: github.com/zelon88
+> If you try it on a test server, I'd like to hear what you find. To hire me: github.com/zelon88
 
 **Claims used:** CLM-0004, CLM-0005, CLM-0008, CLM-0016, CLM-0017, CLM-0028, CLM-0029. It names no price, client or customer count.
 
@@ -94,7 +94,7 @@ The Owner gives Town_Crier no list & Town_Crier keeps none. If he wants to write
 
 ## Before each post
 
-1. **The page is live,** on the profile README, & its link works.
+1. **The profile README is settled.** Its *Hire Me* section is live & its link works. The lines flagged on 2026-12-18 are fixed, or the Owner has decided to leave them: see the campaign file's pushback.
 2. **Read the community's rules** on its own page, today. If they do not allow a maintainer to share his own project, skip it. Where they send projects to a weekly thread, use only that thread.
 3. **Install it on a test box & convert a file yourself,** the day you post. Post only what you have seen work.
 4. **Re-check the numbers** against the [register](../CLAIMS/CLAIMS_REGISTER.md): CLM-0004, CLM-0005, CLM-0008, CLM-0016, CLM-0017 & CLM-0028. CLM-0017's page should still be up.
