@@ -36,7 +36,7 @@ The campaign file is the plan. This is its post pack, the same split as [CAM-000
 
 ## Where to post
 
-All three candidates send a project post to a weekly thread, as far as I can read. I could not open Reddit, so most of this comes from mirrors & search snippets, & the Owner reads each community's own rules page first. If they do not allow it, skip it.
+**2026-12-18:** the Owner's first Reddit posts were mostly removed, so Reddit is optional. All three candidates send a project post to a weekly thread, as far as I can read. I could not open Reddit, so most of this comes from mirrors & search snippets, & the Owner reads each community's own rules page first. If they do not allow it, skip it.
 
 | Where | What I could read | Still to check | Use |
 | :--- | :--- | :--- | :--- |

@@ -10,6 +10,8 @@ Draft answers for HRConvert2 on the general application form, written in the Own
 
 **While it is pending,** no copy says the project has been funded, selected or accepted. *Applied* is the most we say, & only when the Owner says so.
 
+**Governance.** The program asks for a clear governance structure before kickoff. HRConvert2's [GOVERNANCE.md](https://github.com/zelon88/HRConvert2/blob/HEAD/.github/GOVERNANCE.md) was merged on 2026-12-18. It lists its own open gaps.
+
 ## Before you submit
 
 Applications are taken on a rolling basis, & one submission covers every upcoming session. Eight things need the Owner's call first.

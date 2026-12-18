@@ -104,3 +104,11 @@ The Owner's README stands as the Work with me page.
 
 -CAM-0001 & its post pack: the Hire Me section of the Owner's profile README is the page, as he decided on 2026-12-18. The longer page stays as an option. Draft B ends with: To hire me: github.com/zelon88.
 -Pushback recorded in CAM-0001: the profile README carries wording the Purple_Team records bar or have not cleared. Town_Crier does not edit it. The Owner decides. Checklist updated.
+
+--------------------
+COMMIT 12/18/2026
+Town_Crier adopts HRConvert2's governance file.
+
+-HRConvert2's .github/GOVERNANCE.md was merged on 2026-12-18. It names Town_Crier as a role & says the same about it as the charter. The charter (section 3), AGENTS.md (section 2, item 4), the README & the fund application's note point to it. If it & the charter differ, Town_Crier halts & asks the Owner.
+-Checklist: the governance item is done. Two new items, for others: name Town_Crier in the Quality Manual (QC & the Owner) & link the file from HRConvert2's README (the product chat).
+-The Owner's profile README was edited on the Owner's instruction: the four lines flagged in CAM-0001 now use cleared or plain wording. The Owner's first Reddit posts were mostly removed, so the README & the post pack say Reddit is optional.
