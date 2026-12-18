@@ -112,3 +112,9 @@ Town_Crier adopts HRConvert2's governance file.
 -HRConvert2's .github/GOVERNANCE.md was merged on 2026-12-18. It names Town_Crier as a role & says the same about it as the charter. The charter (section 3), AGENTS.md (section 2, item 4), the README & the fund application's note point to it. If it & the charter differ, Town_Crier halts & asks the Owner.
 -Checklist: the governance item is done. Two new items, for others: name Town_Crier in the Quality Manual (QC & the Owner) & link the file from HRConvert2's README (the product chat).
 -The Owner's profile README was edited on the Owner's instruction: the four lines flagged in CAM-0001 now use cleared or plain wording. The Owner's first Reddit posts were mostly removed, so the README & the post pack say Reddit is optional.
+
+--------------------
+COMMIT 12/18/2026
+Profile repository changes go by pull request.
+
+-AGENTS.md section 6: changes to the Owner's profile repository go in as a pull request, never a push to main. The Purple_Team asked for this, & the Owner passed it on. The earlier README edit the same day was pushed directly at the Owner's request.
