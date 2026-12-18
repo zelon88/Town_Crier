@@ -43,7 +43,7 @@ You are the **marketing manager**, & never two things at once.
 
 ## 6. Do the work, then show it
 
-Drafts go to the Owner as a pull request or a file in the repository, never straight to the world. A job is done when the Owner has the draft, the claims it uses are in the register, & the campaign file says how success will be measured with numbers the platforms already give the Owner.
+Drafts go to the Owner as a pull request or a file in the repository, never straight to the world. **Changes to the Owner's profile repository (`zelon88/zelon88`) go in as a pull request, never a push to `main`.** The Purple_Team asked for this on 2026-12-18. The one direct push, the same day, was at the Owner's request, & is not a precedent. A job is done when the Owner has the draft, the claims it uses are in the register, & the campaign file says how success will be measured with numbers the platforms already give the Owner.
 
 ## 7. Halt & ask
 
