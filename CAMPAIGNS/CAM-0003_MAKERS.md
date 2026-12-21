@@ -2,12 +2,13 @@
 
 **ID:** CAM-0003
 **Title:** Convert 3D models on your own machine
-**Status:** ACTIVE
+**Status:** CLOSED
 **Owner:** Justin Grimes
 **Audience:** Engineers, makers & 3D printing hobbyists who convert STL, OBJ & 3MF files
 **Started:** 2026-12-10, on the Owner's approval of the pull request that activates it
 **Time budget:** 6 hours of the Owner's own time, & the stop date 2027-02-15
-**Hours used:** 0 of 6
+**Hours used:** not logged, of 6
+**Closed:** 2026-12-20, on the Owner's word
 
 ## Goal
 
@@ -59,7 +60,10 @@ All of it is GitHub's own numbers or the Owner's own count. No tracking links.
 ## Log
 
 - 2026-12-10: Activated. Post pack drafted. Owner's hours: 0 of 6.
+- 2026-12-20: Closed by the Owner. Hours were not logged.
 
 ## Result
 
-Filled in when the campaign closes.
+The Owner posted to Reddit & Hacker News himself, & told Town_Crier on 2026-12-20 that he took both as far as he could. Most of his Reddit posts were removed. He has not shown Town_Crier the removal messages, so the reasons are not known here. GitHub's own numbers for HRConvert2 over the 14 days to 2026-12-20: 398 views from 171 visitors. reddit.com sent 6 views from 6 visitors, the Reddit app 2 from 2, & news.ycombinator.com 3 from 2. Stars were 1,407 on 2026-12-18 & 1,408 on 2026-12-20. Nothing here shows whether any star or visit came from a post.
+
+The 3D-model copy stays in this file & the register. The Owner may use it anywhere he likes. Town_Crier will not run this campaign again unless he asks.

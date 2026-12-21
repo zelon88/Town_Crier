@@ -43,7 +43,7 @@ The records bar this wording, so it is never used here:
 - *No third-party connections*, *never connects to the internet* & *works offline*.
 - *Your files never leave your server*. It has no clearance of its own.
 
-A clearance lapses when a release does not re-confirm it, is suspended while an open NCR or hold contradicts it, & lapses each 1 January. **Before each post the Owner opens CLR-0001 & CLR-0002.** If either is not `CLEARED`, that paragraph comes down. Purple_Team's NCR-0018 is open on a mismatch between the README's Docker command & `config.php`'s comment. If it finds the README wrong, CLR-0001 is suspended.
+A clearance lapses when a release does not re-confirm it, is suspended while an open NCR or hold contradicts it, & lapses on the 1 January its record names (CLR-0001 & CLR-0002: 2028-01-01). **Before each post the Owner opens CLR-0001 & CLR-0002.** If either is not `CLEARED`, that paragraph comes down. Purple_Team's NCR-0018 is open on a mismatch between the README's Docker command & `config.php`'s comment. If it finds the README wrong, CLR-0001 is suspended.
 
 ## Where & how
 

@@ -37,13 +37,13 @@ Section 4 uses [CLR-0001](https://github.com/zelon88/Purple_Team/blob/main/RECOR
 
 The article adds no claim of its own about the sandbox. The record bars any claim about network isolation (NCR-0011 is open), *every conversion is sandboxed*, *always sandboxed*, *cannot be exploited*, *secure* as an absolute & any guarantee. The article says, citing CLM-0020, that sandbox bypasses have happened in Ghostscript, & that its wording on HRConvert2 is what QC cleared.
 
-A clearance lapses when a release does not re-confirm it, is suspended while an open NCR or hold contradicts it, & lapses each 1 January. **Open CLR-0001 on the day the article goes out & again at each edit.** NCR-0018, open, concerns a mismatch between the README's Docker command & `config.php`'s comment. If it finds the README wrong, CLR-0001 is suspended & the article's section 4 comes down.
+A clearance lapses when a release does not re-confirm it, is suspended while an open NCR or hold contradicts it, & lapses on the 1 January its record names (CLR-0001 & CLR-0002: 2028-01-01). **Open CLR-0001 on the day the article goes out & again at each edit.** NCR-0018, open, concerns a mismatch between the README's Docker command & `config.php`'s comment. If it finds the README wrong, CLR-0001 is suspended & the article's section 4 comes down.
 
 ## Where & how
 
 - **Drafted by Town_Crier** as a markdown file in this repository, for the Owner to edit.
 - **Where it lives is the Owner's decision.** Medium & dev.to add their own tracking to readers. Town_Crier adds none, but the Owner decides whether that is acceptable. The nearest option that adds nothing is the article as a file in a repository, which GitHub renders.
-- **Shared by the Owner** as himself, in up to 3 developer communities whose rules allow it.
+- **Shared by the Owner** as himself, in up to 3 developer communities whose rules allow it. Reddit & Hacker News are closed (CAM-0001 & CAM-0003, 2026-12-20), so he names the places.
 
 ## The ask
 
