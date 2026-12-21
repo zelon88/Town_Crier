@@ -2,12 +2,13 @@
 
 **ID:** CAM-0001
 **Title:** A converter you can install for a client
-**Status:** ACTIVE
+**Status:** CLOSED
 **Owner:** Justin Grimes
 **Audience:** IT service providers & consultants who look after schools, clinics, small offices & town offices
 **Started:** 2026-12-11, on the Owner's approval of the pull request that activates it
 **Time budget:** 8 hours of the Owner's own time, & the stop date 2027-01-31
-**Hours used:** 0 of 8
+**Hours used:** not logged, of 8
+**Closed:** 2026-12-20, on the Owner's word
 
 ## Goal
 
@@ -66,7 +67,10 @@ All of it is GitHub's own numbers, the community's own numbers on the Owner's po
 ## Log
 
 - 2026-12-11: Activated. Page & three drafts written. Owner's hours: 0 of 8.
+- 2026-12-20: Closed by the Owner. Hours were not logged.
 
 ## Result
 
-Filled in when the campaign closes.
+The Owner posted to Reddit & Hacker News himself, & told Town_Crier on 2026-12-20 that he took both as far as he could. Most of his Reddit posts were removed. He has not shown Town_Crier the removal messages, so the reasons are not known here. GitHub's own numbers for HRConvert2 over the 14 days to 2026-12-20: 398 views from 171 visitors. reddit.com sent 6 views from 6 visitors, the Reddit app 2 from 2, & news.ycombinator.com 3 from 2. Stars were 1,407 on 2026-12-18 & 1,408 on 2026-12-20. Nothing here shows whether any star or visit came from a post. Town_Crier has seen no work enquiry, & cannot see the Owner's email.
+
+The *Hire Me* section of the Owner's profile README stays as the *Work with me* page. His address, his offer & his invoicing stand as register rows CLM-0029 to CLM-0031, which he re-confirms when they are older than 31 days.

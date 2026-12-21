@@ -1,7 +1,8 @@
 # CAM-0003 post pack
 
 **Campaign:** [CAM-0003](CAM-0003_MAKERS.md)
-**Status:** DRAFT
+**Status:** CLOSED
+**Closed:** 2026-12-20. The campaign is closed. This pack stays as a record & is not used.
 **Owner:** Justin Grimes
 **Drafted:** 2026-12-10
 

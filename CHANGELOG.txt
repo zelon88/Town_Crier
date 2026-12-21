@@ -118,3 +118,13 @@ COMMIT 12/18/2026
 Profile repository changes go by pull request.
 
 -AGENTS.md section 6: changes to the Owner's profile repository go in as a pull request, never a push to main. The Purple_Team asked for this, & the Owner passed it on. The earlier README edit the same day was pushed directly at the Owner's request.
+
+--------------------
+COMMIT 12/20/2026
+Close the Reddit campaigns. Add CAM-0006, six Facebook posts.
+
+-CAM-0001 & CAM-0003 CLOSED on the Owner's word: he took Reddit & Hacker News as far as he could. Results written up. Their post packs are CLOSED, kept as records.
+-CAM-0006 added & ACTIVE: one flagship project a day on the HonestRepair Software Facebook page, in the Owner's order. 3 hours, stop 2027-01-10. The post pack holds the six posts.
+-Register: CLM-0032 to CLM-0048 added for HRCloud3, HRProprietary, Purple_Team, HRProtect & ScanCore. CLM-0037, HRCloud3's encryption, is PENDING & unused. CLM-0001 to CLM-0003 re-checked. CLM-0013 no longer counts nonconformance reports.
+-Purple_Team MN-0006 carried in: a clearance lapses on the 1 January its record names. CLR-0001 & CLR-0002 lapse on 2028-01-01. The Quality Manual now names Town_Crier.
+-Checklist, README & CAM-0005 updated to match.
