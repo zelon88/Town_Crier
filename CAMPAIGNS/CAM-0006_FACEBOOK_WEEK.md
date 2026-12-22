@@ -19,11 +19,11 @@ This is the Owner's call, & it is not from the [audience research](../RESEARCH/A
 
 ## What it says
 
-One post for each project, in the Owner's order: HRConvert2, HRCloud3, HRProprietary, Purple_Team, HRProtect, ScanCore. Each says what the project is, what it has today & where to read more, & says plainly how finished it is: HRProtect is an early build, & HRCloud3 is a rebuild with more planned. The Owner writes as himself, in the first person. [The post pack](CAM-0006_POSTS.md) has all six.
+One post for each project, in the Owner's order: HRConvert2, HRCloud3, HRProprietary, Purple_Team, HRProtect, ScanCore. Each says what the project is, what it has today & where to read more, & says plainly how finished it is: HRProtect is a command-line program that does not watch a server, & HRCloud3 is a rebuild with more planned. The Owner writes as himself, in the first person. [The post pack](CAM-0006_POSTS.md) has all six.
 
-Nothing says a project is secure, safe or private, except HRConvert2's no-cookies line, which is Purple_Team's cleared wording, word for word.
+Nothing says a project is secure, safe or private. The only privacy lines are Purple_Team's cleared wording, word for word: HRConvert2's no-cookies line (CLR-0002), the no-outside-contact lines for HRCloud3, the Engine, HRProtect & ScanCore (CLR-0003 to CLR-0006) & HRCloud3's three encryption sentences (CLR-0007), which go out together or not at all.
 
-**Claims used:** CLM-0001, CLM-0004, CLM-0005, CLM-0008, CLM-0009, CLM-0016 & CLM-0012 (`CLEARED`, CLR-0002, word for word) for HRConvert2. CLM-0032 to CLM-0036 for HRCloud3. CLM-0038 to CLM-0040 for HRProprietary. CLM-0013, CLM-0022, CLM-0028, CLM-0041 & CLM-0042 for Purple_Team. CLM-0043 & CLM-0044 for HRProtect. CLM-0045 to CLM-0048 for ScanCore. None is `PENDING`, `SUSPENDED` or `RETIRED`. CLM-0037, HRCloud3's encryption, is `PENDING` & is not used.
+**Claims used:** CLM-0001, CLM-0004, CLM-0005, CLM-0008, CLM-0009, CLM-0016 & CLM-0012 (`CLEARED`, CLR-0002, word for word) for HRConvert2. CLM-0032 to CLM-0036 for HRCloud3, with CLM-0037 (`CLEARED`, CLR-0007), CLM-0049 & CLM-0051 (`CLEARED`, CLR-0003). CLM-0038 to CLM-0040 for HRProprietary, with CLM-0052 (`CLEARED`, CLR-0004). CLM-0013, CLM-0022, CLM-0028, CLM-0041 & CLM-0042 for Purple_Team. CLM-0043, CLM-0044, CLM-0059 & CLM-0055 (`CLEARED`, CLR-0005) for HRProtect. CLM-0045 to CLM-0048 & CLM-0057 (`CLEARED`, CLR-0006) for ScanCore. None is `PENDING`, `SUSPENDED` or `RETIRED`. CLM-0050, CLM-0053 & CLM-0058 are cleared & held back for replies.
 
 ## Where & how
 
@@ -56,16 +56,21 @@ HRConvert2's traffic for the 14 days to 2026-12-20 was 398 views from 171 visito
 
 ## Pushback
 
-Town_Crier's notes of 2026-12-20. The Owner's decision on each is waiting.
+Town_Crier's notes of 2026-12-20, with the Owner's answers of 2026-12-21 & Purple_Team's of the same night.
 
-1. **HRCloud3's repository does not match its README.** Its GitHub description still reads "Early prototypes", & it has no release or tag, but its README says to "unpack a release". A reader from Day 2 finds neither. The post says "its README describes version 1.1.5" & never "released". Fixing the description & cutting a release is the Owner's & the HRCloud3 chat's, before Day 2.
-2. **Four READMEs say what Purple_Team bars.** HRCloud3, HRProprietary, HRProtect & ScanCore each open with a "No cookies · No databases · No third party connections · No analytics" line, & HRProprietary calls itself "security-first". Purple_Team bars "no third-party connections" for HRConvert2 (CLR-0002), & none of the four has a clearance. The posts say none of it, but the READMEs they link to do. Those lines are for the product chats to change or for Purple_Team to clear. Town_Crier edits no product repository.
-3. **HRCloud3's best feature is not in its post.** Encryption is a security claim, so CLM-0037 is `PENDING`. If Purple_Team clears a sentence before Day 2, it goes in word for word.
-4. **Expect little from this.** A page's reach is mostly the people who already know it. Reddit & Hacker News together sent 11 views. This costs three hours & a week, so it is worth doing, but the funding application & the GitHub-side work on the checklist (Discussions, a README screenshot, the Docker Hub overview) are likelier to move the numbers.
+1. **HRCloud3's repository does not match its README.** *The Owner, 2026-12-21: it will be fixed in the release he hopes to push that night. Town_Crier re-reads the repository, then refreshes Day 2 & CLM-0036 (version, & whether it is a release).* At 23:35 on 2026-12-21 its GitHub description still read "Early prototypes", & it had no release or tag, but its README says to "unpack a release". The post says "its README describes version 1.1.5" & never "released". When the release lands, Purple_Team must re-confirm CLR-0003 & CLR-0007 against it before Day 2 uses them.
+2. **Four READMEs said what Purple_Team bars.** *Answered: [NCR-0038](https://github.com/zelon88/Purple_Team/blob/main/RECORDS/NCR/NCR-0038.md), open.* HRCloud3, HRProprietary, HRProtect & ScanCore open with "No cookies · No databases · No third party connections · No analytics · No exceptions", & HRProprietary calls itself "security-first". Purple_Team's clearances CLR-0003 to CLR-0006 give the lines that may be said, & NCR-0038 asks each product chat to change its README, in a release the Owner chooses. Until then a reader who follows a post's link meets the old line. The posts say none of it. Town_Crier edits no product repository.
+3. **HRCloud3's best feature was not in its post.** *Answered: [CLR-0007](https://github.com/zelon88/Purple_Team/blob/main/RECORDS/CLEARANCES/CLR-0007.md), `CLEARED`.* Day 2 now carries its three sentences, together. They say what it does not do as plainly as what it does.
+4. **HRAI cannot yet find every file by name.** *New, 2026-12-21: [NCR-0039](https://github.com/zelon88/Purple_Team/blob/main/RECORDS/NCR/NCR-0039.md), open.* A search that begins or ends with a digit from 0, 1, 2, 8 or 9, or with C, D or x, fails in v1.1.5. Day 2 no longer says it "finds files by name". It goes back when a release carries the fix.
+5. **Three GitHub descriptions do not match the clearances.** HRCloud3's still says "Early prototypes" (item 1). ScanCore's says "self-updating", which CLR-0006 bars: it updates when it is told to. HRProtect's says "Comprehensive A/V Client, IDS, & Blue Team C&C", which no clearance covers & which does not say what the README says it is. These are the Owner's to change, in the repository's About box, whenever he likes.
+6. **HRProtect's schedule has never been started by its tests.** Its README says so in its first note, & Day 5 now says so too. The earlier text said only that it can run a scan on a schedule.
+7. **Expect little from this.** A page's reach is mostly the people who already know it. Reddit & Hacker News together sent 11 views. This costs three hours & a week, so it is worth doing, but the funding application & the GitHub-side work on the checklist (Discussions, a README screenshot, the Docker Hub overview) are likelier to move the numbers.
 
 ## Log
 
 - 2026-12-20: Drafted & activated. CAM-0001 & CAM-0003 closed in the same pull request, so one campaign is `ACTIVE`. Owner's hours: 0 of 3.
+- 2026-12-21: [PR #9](https://github.com/zelon88/Town_Crier/pull/9) merged at 01:07, so the campaign is live. The Owner answered pushback 1 to 3 (above). Day 4 corrected: Purple_Team now has 8 SOPs, & 4 of them are drafts. The first text said 7 SOPs & did not say so.
+- 2026-12-21, late: Purple_Team's PR #96 cleared CLR-0003 to CLR-0007 & opened NCR-0038 & NCR-0039. Days 2, 3, 5 & 6 now carry the cleared lines, Day 5 is v1.0.0 & Day 3 is v5.1.6. Day 1's star count is 1,410. CLM-0049 to CLM-0059 added; CLM-0037 is `CLEARED`.
 
 ## Result
 
