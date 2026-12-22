@@ -128,3 +128,10 @@ Close the Reddit campaigns. Add CAM-0006, six Facebook posts.
 -Register: CLM-0032 to CLM-0048 added for HRCloud3, HRProprietary, Purple_Team, HRProtect & ScanCore. CLM-0037, HRCloud3's encryption, is PENDING & unused. CLM-0001 to CLM-0003 re-checked. CLM-0013 no longer counts nonconformance reports.
 -Purple_Team MN-0006 carried in: a clearance lapses on the 1 January its record names. CLR-0001 & CLR-0002 lapse on 2028-01-01. The Quality Manual now names Town_Crier.
 -Checklist, README & CAM-0005 updated to match.
+
+--------------------
+COMMIT 12/21/2026
+CAM-0006: say how many SOPs are drafts.
+
+-Day 4 said 7 SOPs. Purple_Team now has 8, & 4 of them are DRAFT. CLM-0013 & the post now say so. Town_Crier's own miss: the count had no status check.
+-The Owner's answers to CAM-0006 pushback 1 to 3 recorded.

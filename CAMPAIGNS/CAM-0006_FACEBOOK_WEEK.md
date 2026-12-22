@@ -56,16 +56,17 @@ HRConvert2's traffic for the 14 days to 2026-12-20 was 398 views from 171 visito
 
 ## Pushback
 
-Town_Crier's notes of 2026-12-20. The Owner's decision on each is waiting.
+Town_Crier's notes of 2026-12-20, with the Owner's answers of 2026-12-21.
 
-1. **HRCloud3's repository does not match its README.** Its GitHub description still reads "Early prototypes", & it has no release or tag, but its README says to "unpack a release". A reader from Day 2 finds neither. The post says "its README describes version 1.1.5" & never "released". Fixing the description & cutting a release is the Owner's & the HRCloud3 chat's, before Day 2.
-2. **Four READMEs say what Purple_Team bars.** HRCloud3, HRProprietary, HRProtect & ScanCore each open with a "No cookies · No databases · No third party connections · No analytics" line, & HRProprietary calls itself "security-first". Purple_Team bars "no third-party connections" for HRConvert2 (CLR-0002), & none of the four has a clearance. The posts say none of it, but the READMEs they link to do. Those lines are for the product chats to change or for Purple_Team to clear. Town_Crier edits no product repository.
-3. **HRCloud3's best feature is not in its post.** Encryption is a security claim, so CLM-0037 is `PENDING`. If Purple_Team clears a sentence before Day 2, it goes in word for word.
+1. **HRCloud3's repository does not match its README.** *The Owner, 2026-12-21: it will be fixed in the release he hopes to push that night. Town_Crier re-reads the repository, then refreshes Day 2 & CLM-0036 (version, & whether it is a release).* Its GitHub description still reads "Early prototypes", & it has no release or tag, but its README says to "unpack a release". A reader from Day 2 finds neither. The post says "its README describes version 1.1.5" & never "released". Fixing the description & cutting a release is the Owner's & the HRCloud3 chat's, before Day 2.
+2. **Four READMEs say what Purple_Team bars.** *The Owner, 2026-12-21: taking this to Purple_Team.* HRCloud3, HRProprietary, HRProtect & ScanCore each open with a "No cookies · No databases · No third party connections · No analytics" line, & HRProprietary calls itself "security-first". Purple_Team bars "no third-party connections" for HRConvert2 (CLR-0002), & none of the four has a clearance. The posts say none of it, but the READMEs they link to do. Those lines are for the product chats to change or for Purple_Team to clear. Town_Crier edits no product repository.
+3. **HRCloud3's best feature is not in its post.** *The Owner, 2026-12-21: taking this to Purple_Team.* Encryption is a security claim, so CLM-0037 is `PENDING`. If Purple_Team clears a sentence before Day 2, it goes in word for word.
 4. **Expect little from this.** A page's reach is mostly the people who already know it. Reddit & Hacker News together sent 11 views. This costs three hours & a week, so it is worth doing, but the funding application & the GitHub-side work on the checklist (Discussions, a README screenshot, the Docker Hub overview) are likelier to move the numbers.
 
 ## Log
 
 - 2026-12-20: Drafted & activated. CAM-0001 & CAM-0003 closed in the same pull request, so one campaign is `ACTIVE`. Owner's hours: 0 of 3.
+- 2026-12-21: [PR #9](https://github.com/zelon88/Town_Crier/pull/9) merged at 01:07, so the campaign is live. The Owner answered pushback 1 to 3 (above). Day 4 corrected: Purple_Team now has 8 SOPs, & 4 of them are drafts. The first text said 7 SOPs & did not say so.
 
 ## Result
 

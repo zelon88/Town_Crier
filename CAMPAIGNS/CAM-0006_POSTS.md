@@ -12,7 +12,7 @@ Six posts for the HonestRepair Software page on Facebook (@honestrepair), one a 
 The Owner, in this order:
 
 1. **Check Purple_Team's `RECORDS/HOLDS`.** On 2026-12-20 HOLD-0001 to HOLD-0006 were all released & none was open. If a hold is open on the product the post is about, skip that post.
-2. **Re-check the numbers against the text.** HRConvert2's stars, HRProprietary's v5.1.5, HRProtect's v0.0.9 & ScanCore's v2.0.0. If one moved, change the text & its register row.
+2. **Re-check the numbers against the text.** HRConvert2's stars, HRProprietary's v5.1.5, HRProtect's v0.0.9, ScanCore's v2.0.0 & Purple_Team's counts, including how many SOPs are `DRAFT`. If one moved, change the text & its register row.
 3. **Day 1 only: open [CLR-0002](https://github.com/zelon88/Purple_Team/blob/main/RECORDS/CLEARANCES/CLR-0002.md).** It must say `CLEARED`. If it does not, the no-cookies paragraph comes out.
 4. **Open the link & read the top of the README.** If the page does not say what the post says, change the post.
 5. **Attach the square logo with its alt text.** No hashtags. No asking for likes, shares or tags.
@@ -98,7 +98,7 @@ Alt text: *The Purple_Team logo.*
 ```
 Day 4 of 6: Purple_Team
 
-Purple_Team is how HonestRepair checks its own work. Our quality system is public, with its failures written down: a Quality Manual, 7 SOPs, 3 work instructions, 3 CAPAs & 3 audits, as of 20 Dec 2026.
+Purple_Team is how HonestRepair checks its own work. Our quality system is public, with its failures written down: a Quality Manual, 8 SOPs (4 in force & 4 still drafts), 3 work instructions, 3 CAPAs & 3 audits, as of 21 Dec 2026.
 
 The team that builds a release never inspects it. A fresh AI session inspects each one, & Purple_Team is our own quality function, not an outside auditor.
 
