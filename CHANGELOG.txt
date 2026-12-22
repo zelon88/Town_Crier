@@ -135,3 +135,13 @@ CAM-0006: say how many SOPs are drafts.
 
 -Day 4 said 7 SOPs. Purple_Team now has 8, & 4 of them are DRAFT. CLM-0013 & the post now say so. Town_Crier's own miss: the count had no status check.
 -The Owner's answers to CAM-0006 pushback 1 to 3 recorded.
+
+--------------------
+COMMIT 12/21/2026
+Carry in Purple_Team's CLR-0003 to CLR-0007.
+
+-Register: CLM-0049 to CLM-0059 added, each cleared sentence word for word. CLM-0037, HRCloud3's encryption, is CLEARED by CLR-0007, & its three sentences go out together. CLM-0001 is 1,410 stars. CLM-0040 is v5.1.6. CLM-0034 & CLM-0044 are HEDGED, & CLM-0043 no longer says early build.
+-CAM-0006 posts: Day 2 carries the CLR-0003 & CLR-0007 lines. Day 3 is v5.1.6 with the CLR-0004 line. Day 5 is v1.0.0 with the CLR-0005 paragraph. Day 6 carries the CLR-0006 line. Day 1 is 1,410 stars.
+-Day 2 no longer says HRAI finds files by name while NCR-0039 is open. Day 5 now says its scheduled scans have only been written & read by its tests, never started: Town_Crier's own miss, the README says so in its first note.
+-Register & posts: the words Purple_Team bars on 2026-12-21 added to the lists. CLR-0001 to CLR-0007 lapse on 2028-01-01.
+-CAM-0006 pushback answered: NCR-0038 for the four READMEs, CLR-0007 for encryption. NCR-0039 & three repository descriptions added.
