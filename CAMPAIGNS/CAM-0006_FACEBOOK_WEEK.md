@@ -71,6 +71,7 @@ Town_Crier's notes of 2026-12-20, with the Owner's answers of 2026-12-21 & Purpl
 - 2026-12-20: Drafted & activated. CAM-0001 & CAM-0003 closed in the same pull request, so one campaign is `ACTIVE`. Owner's hours: 0 of 3.
 - 2026-12-21: [PR #9](https://github.com/zelon88/Town_Crier/pull/9) merged at 01:07, so the campaign is live. The Owner answered pushback 1 to 3 (above). Day 4 corrected: Purple_Team now has 8 SOPs, & 4 of them are drafts. The first text said 7 SOPs & did not say so.
 - 2026-12-21, late: Purple_Team's PR #96 cleared CLR-0003 to CLR-0007 & opened NCR-0038 & NCR-0039. Days 2, 3, 5 & 6 now carry the cleared lines, Day 5 is v1.0.0 & Day 3 is v5.1.6. Day 1's star count is 1,410. CLM-0049 to CLM-0059 added; CLM-0037 is `CLEARED`.
+- 2026-12-29: The Owner has held the campaign since 2026-12-22. Day 4's counts are refreshed. Every other day is stale: HRProprietary v5.2.1 & HRProtect v1.0.1 were released, HRConvert2 v4.5.0 passed inspection, CLR-0001 is suspended & HOLD-0011 is open on HRProtect. Refresh each day & its register rows before it restarts.
 
 ## Result
 

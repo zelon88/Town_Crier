@@ -29,8 +29,9 @@ Chosen from the [audience research](../RESEARCH/AUDIENCES.md). Three are for use
 | ID | Title | Audience | Hours | Stop | Status |
 | :--- | :--- | :--- | :-: | :-: | :--- |
 | [CAM-0006](CAM-0006_FACEBOOK_WEEK.md) | Six projects, one a day | The HonestRepair Software page on Facebook | 3 | 2027-01-10 | **ACTIVE** since 2026-12-20 |
+| [CAM-0007](CAM-0007_MODEL_CHANGE.md) | What we got wrong when we changed models | Users, record readers & funders | 2 | 2027-01-31 | DRAFT |
 
-It is not from the audience research. It is the Owner's own plan: one post a day for the six flagship projects.
+CAM-0006 is not from the audience research. It is the Owner's own plan: one post a day for the six flagship projects. The Owner has held it since 2026-12-22, & its posts need refreshing before it restarts. CAM-0007 is the Owner's request of 2026-12-29: one post about what went wrong when the Quality Manager moved to a new model.
 
 ## Next
 
