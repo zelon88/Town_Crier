@@ -1,7 +1,7 @@
 # CAM-0006 post pack
 
 **Campaign:** [CAM-0006](CAM-0006_FACEBOOK_WEEK.md)
-**Status:** DRAFT
+**Status:** CLOSED, 2026-12-30, with its campaign. Kept as a record
 **Owner:** Justin Grimes
 **Drafted:** 2026-12-20
 **Revised:** 2026-12-21, for the clearances CLR-0003 to CLR-0007 & the new versions. 2026-12-29: Day 4's counts only. **The rest is stale:** versions moved from 21 to 26 December, CLR-0001 is suspended & HOLD-0011 is open. Refresh every day before the campaign restarts.

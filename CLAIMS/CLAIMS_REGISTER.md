@@ -29,7 +29,7 @@ A number older than 31 days is re-checked before it is used. Figures that move, 
 
 | ID | Claim | Say it like this | Evidence | Checked | Status | Cleared by |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| CLM-0001 | HRConvert2 has 1,410 GitHub stars. | "1,410 stars on GitHub" | GitHub API, `zelon88/HRConvert2`, `stargazers_count` | 2026-12-21 | `VERIFIED` | n/a |
+| CLM-0001 | HRConvert2 has 1,412 GitHub stars. | "1,412 stars on GitHub" | GitHub API, `zelon88/HRConvert2`, `stargazers_count` | 2026-12-30 | `VERIFIED` | n/a |
 | CLM-0002 | HRConvert2 has 82 forks. | "82 forks" | GitHub API, `forks_count` | 2026-12-20 | `VERIFIED` | n/a |
 | CLM-0003 | HRConvert2 has 25 releases. The latest is v4.4.7, published 2026-12-18. | "25 releases, the latest on 18 Dec 2026" | GitHub API, releases | 2026-12-20 | `VERIFIED` | n/a |
 | CLM-0004 | HRConvert2 is licensed GPL-3.0. | "Free software under the GPLv3" | GitHub API, `license`; the `LICENSE` file | 2026-12-10 | `VERIFIED` | n/a |

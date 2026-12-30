@@ -28,14 +28,14 @@ Chosen from the [audience research](../RESEARCH/AUDIENCES.md). Three are for use
 
 | ID | Title | Audience | Hours | Stop | Status |
 | :--- | :--- | :--- | :-: | :-: | :--- |
-| [CAM-0006](CAM-0006_FACEBOOK_WEEK.md) | Six projects, one a day | The HonestRepair Software page on Facebook | 3 | 2027-01-10 | **ACTIVE** since 2026-12-20 |
+| [CAM-0006](CAM-0006_FACEBOOK_WEEK.md) | Six projects, one a day | The HonestRepair Software page on Facebook | 3 | 2027-01-10 | CLOSED 2026-12-30, cancelled |
 | [CAM-0007](CAM-0007_MODEL_CHANGE.md) | What we got wrong when we changed models | Users, record readers & funders | 2 | 2027-01-31 | DRAFT |
 
-CAM-0006 is not from the audience research. It is the Owner's own plan: one post a day for the six flagship projects. The Owner has held it since 2026-12-22, & its posts need refreshing before it restarts. CAM-0007 is the Owner's request of 2026-12-29: one post about what went wrong when the Quality Manager moved to a new model.
+CAM-0006 is not from the audience research. It is the Owner's own plan: one post a day for the six flagship projects. The Owner cancelled it on 2026-12-30, before any post: see its result. CAM-0007 is the Owner's request of 2026-12-29: one post about what went wrong when the Quality Manager moved to a new model.
 
 ## Next
 
-1. **CAM-0006 is running,** alone. CAM-0001 & CAM-0003 closed on 2026-12-20, when the Owner took Reddit & Hacker News as far as he could. Their post packs stay as records.
-2. **CAM-0002 follows in January,** when school budgets are planned. It can start now, because only one campaign is `ACTIVE`.
-3. **CAM-0004 & CAM-0005 are unblocked.** Purple_Team cleared CLM-0011 (CLR-0001) & CLM-0012 (CLR-0002) on 2026-12-10, & both clearances lapse on 2028-01-01. Both campaigns use QC's wording word for word & say nothing about network isolation. Hold the sandbox paragraph until NCR-0018 closes, & open the `CLR-` records before each post.
-4. **Run two at a time.** Close one before opening the next.
+1. **No campaign is ACTIVE.** CAM-0006 was cancelled on 2026-12-30, & CAM-0001 & CAM-0003 closed on 2026-12-20. Town_Crier's work for now is [research on our users & the market](../RESEARCH/USERS_AND_MARKET.md), by the Owner's word of 2026-12-30.
+2. **CAM-0007 waits as a draft.** It is the Owner's request of 2026-12-29, one post on what went wrong when the Quality Manager moved to a new model. He decides whether & when.
+3. **CAM-0002, CAM-0004 & CAM-0005 wait as drafts.** CAM-0004 & CAM-0005 use CLR-0002 word for word & hold the sandbox paragraph, because CLR-0001 is suspended.
+4. **A campaign starts only when the products are steady.** Before it is activated, Town_Crier asks the Owner whether his hours & the state of the products fit it.
