@@ -1,10 +1,10 @@
 # CAM-0006 post pack
 
 **Campaign:** [CAM-0006](CAM-0006_FACEBOOK_WEEK.md)
-**Status:** DRAFT
+**Status:** CLOSED, 2026-12-30, with its campaign. Kept as a record
 **Owner:** Justin Grimes
 **Drafted:** 2026-12-20
-**Revised:** 2026-12-21, for the clearances CLR-0003 to CLR-0007 & the new versions
+**Revised:** 2026-12-21, for the clearances CLR-0003 to CLR-0007 & the new versions. 2026-12-29: Day 4's counts only. **The rest is stale:** versions moved from 21 to 26 December, CLR-0001 is suspended & HOLD-0011 is open. Refresh every day before the campaign restarts.
 
 Six posts for the HonestRepair Software page on Facebook (@honestrepair), one a day, in the Owner's order. The Owner posts them himself. Nothing here has been posted. Each post is written in the Owner's voice & carries only claims from the [register](../CLAIMS/CLAIMS_REGISTER.md).
 
@@ -12,7 +12,7 @@ Six posts for the HonestRepair Software page on Facebook (@honestrepair), one a 
 
 The Owner, in this order:
 
-1. **Check Purple_Team's `RECORDS/HOLDS`.** On 2026-12-21 HOLD-0001 to HOLD-0006 were all released & none was open. If a hold is open on the product the post is about, skip that post.
+1. **Check Purple_Team's `RECORDS/HOLDS`.** On 2026-12-29 HOLD-0001 to HOLD-0013 were all released but HOLD-0011, which is open on HRProtect v1.1.0. If a hold is open on the product the post is about, skip that post: today that is Day 5.
 2. **Re-check the numbers against the text.** HRConvert2's stars, HRProprietary's v5.1.6, HRProtect's v1.0.0, ScanCore's v2.0.0, HRCloud3's v1.1.5 & Purple_Team's counts, including how many SOPs are `DRAFT`. If one moved, change the text & its register row.
 3. **Open the clearance record for the day, & read its status.** Day 1: [CLR-0002](https://github.com/zelon88/Purple_Team/blob/main/RECORDS/CLEARANCES/CLR-0002.md). Day 2: CLR-0003 & CLR-0007. Day 3: CLR-0004. Day 5: CLR-0005. Day 6: CLR-0006. Each must say `CLEARED`. Each release of a product re-confirms its record, so if a release landed since 21 Dec, its record's notes must say so. If a record is not `CLEARED`, or a release has not been re-confirmed, the line it clears comes out of that post.
 4. **Open the link & read the top of the README.** If the page does not say what the post says, change the post. Today four of the READMEs still carry lines the clearances bar (see CAM-0006, pushback 2).
@@ -107,11 +107,11 @@ Alt text: *The Purple_Team logo.*
 ```
 Day 4 of 6: Purple_Team
 
-Purple_Team is how HonestRepair checks its own work. Our quality system is public, with its failures written down: a Quality Manual, 8 SOPs (4 in force & 4 still drafts), 3 work instructions, 3 CAPAs & 3 audits, as of 21 Dec 2026.
+Purple_Team is how HonestRepair checks its own work. Our quality system is public, with its failures written down: a Quality Manual, 10 SOPs (8 in force & 2 still drafts), 3 work instructions, 6 CAPAs & 7 audits, as of 29 Dec 2026.
 
 The team that builds a release never inspects it. A fresh AI session inspects each one, & Purple_Team is our own quality function, not an outside auditor.
 
-Six holds so far, each fixed or released by me with my reason on the record.
+Thirteen holds so far. Twelve are released, each with its reason on the record, & one is open.
 
 A Quality Manual that maps to ISO 9001 & AS9100D. It is a map, not a certificate.
 

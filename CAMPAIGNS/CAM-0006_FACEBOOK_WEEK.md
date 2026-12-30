@@ -2,12 +2,13 @@
 
 **ID:** CAM-0006
 **Title:** Six projects, one a day
-**Status:** ACTIVE
+**Status:** CLOSED
 **Owner:** Justin Grimes
 **Audience:** Whoever the HonestRepair Software page on Facebook (@honestrepair) reaches: people the Owner knows, & the people they share with
 **Started:** 2026-12-20, on the Owner's request, in the pull request that activates it
 **Time budget:** 3 hours of the Owner's own time, & the stop date 2027-01-10
-**Hours used:** 0 of 3
+**Hours used:** not logged, of 3
+**Closed:** 2026-12-30, cancelled by the Owner
 
 ## Goal
 
@@ -71,7 +72,16 @@ Town_Crier's notes of 2026-12-20, with the Owner's answers of 2026-12-21 & Purpl
 - 2026-12-20: Drafted & activated. CAM-0001 & CAM-0003 closed in the same pull request, so one campaign is `ACTIVE`. Owner's hours: 0 of 3.
 - 2026-12-21: [PR #9](https://github.com/zelon88/Town_Crier/pull/9) merged at 01:07, so the campaign is live. The Owner answered pushback 1 to 3 (above). Day 4 corrected: Purple_Team now has 8 SOPs, & 4 of them are drafts. The first text said 7 SOPs & did not say so.
 - 2026-12-21, late: Purple_Team's PR #96 cleared CLR-0003 to CLR-0007 & opened NCR-0038 & NCR-0039. Days 2, 3, 5 & 6 now carry the cleared lines, Day 5 is v1.0.0 & Day 3 is v5.1.6. Day 1's star count is 1,410. CLM-0049 to CLM-0059 added; CLM-0037 is `CLEARED`.
+- 2026-12-29: The Owner has held the campaign since 2026-12-22. Day 4's counts are refreshed. Every other day is stale: HRProprietary v5.2.1 & HRProtect v1.0.1 were released, HRConvert2 v4.5.0 passed inspection, CLR-0001 is suspended & HOLD-0011 is open on HRProtect. Refresh each day & its register rows before it restarts.
 
 ## Result
 
-Filled in when the campaign closes.
+**Cancelled by the Owner on 2026-12-30, before it ran.** His reasons: the Owner & the products were not ready for it, the timing was off & he was busy. He had held it since 2026-12-22. Town_Crier has no record of a post going out. No hours were logged, & the *Before* star table was never read again.
+
+What Town_Crier takes from it:
+
+- **The posts aged faster than the week.** Between 20 & 26 December four of the six projects shipped new versions, one clearance was suspended & a hold opened on another. A cleared line is only as good as its record, & each release re-confirms it. A campaign that runs through a release cycle must be re-checked every day, & that costs the Owner hours he does not have.
+- **The pushback was right, & incomplete.** Item 7 said to expect little. Town_Crier did not ask whether a week of daily posts fit the Owner's hours & the state of the products, only whether the posts were true. It asks that first now.
+- **The posts & the register rows stay as a record.** The wording is free to reuse once the products are steady. Every cleared line must be read against its record first, & every number re-checked.
+
+Next, by the Owner's word of 2026-12-30: Town_Crier works on [who our users are & what the market looks like](../RESEARCH/USERS_AND_MARKET.md), & runs no campaign.
